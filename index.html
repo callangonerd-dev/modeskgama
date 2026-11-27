@@ -8547,10 +8547,10 @@ window.addLinhaReq=function(dados){
   const box=document.getElementById('rq-linhas'); if(!box)return;
   const row=document.createElement('div'); row.className='grid grid-cols-12 gap-2 items-center rq-linha';
   const cat0=d.categoria||autoCategoria117(d.nome);
-  row.innerHTML=`<input class="${inputCls} col-span-4 rq-nome" list="bib-itens" placeholder="Produto" value="${esc(d.nome)}"/>
+  row.innerHTML=`<input class="${inputCls} col-span-6 rq-nome" list="bib-itens" placeholder="Produto" value="${esc(d.nome)}"/>
    <input class="${inputCls} col-span-1 rq-un" placeholder="Un" value="${esc(d.unidade||'')}"/>
    <input class="${inputCls} col-span-2 rq-qtd" type="number" min="0.001" step="any" inputmode="decimal" title="Quantidade que chegou" value="${esc(qtd)}"/>
-   <input class="${inputCls} col-span-2 rq-val" type="date" title="Data de vencimento" value="${esc(d.validadeRec||d.validade||'')}"/>
+   <input class="${inputCls} hidden rq-val" type="date" title="Data de vencimento" value="${esc(d.validadeRec||d.validade||'')}"/>
    <select class="${inputCls} col-span-2 rq-cat" title="Categoria (automática, pode alterar)">${opts(cat0)}</select>
    <input type="hidden" class="rq-nec" value="${esc(qtd)}"/><input type="hidden" class="rq-req" value="${esc(qtd)}"/><input type="hidden" class="rq-est" value="0"/>
    <button type="button" class="col-span-1 text-slate-400 hover:text-red-500" title="Remover linha"><i class="fa-solid fa-xmark"></i></button>`;
@@ -8571,8 +8571,8 @@ window.addLinhaReq=function(dados){
 function ajustarCabecalho(){
   const mb=document.getElementById('modal-box')||document;
   mb.querySelectorAll('.grid.grid-cols-12').forEach(g=>{ if(/Necess/.test(g.textContent)&&/Requisit/.test(g.textContent)&&!g.querySelector('input'))
-    g.innerHTML='<div class="col-span-4">Item</div><div class="col-span-1">Un</div><div class="col-span-2">Qtd recebida</div><div class="col-span-2">Validade</div><div class="col-span-2">Categoria</div>'; });
-  mb.querySelectorAll('p').forEach(p=>{if(/desconta o que já existe no estoque/.test(p.textContent))p.textContent='Dê entrada dos itens que chegaram: confira a quantidade e a data de vencimento. A categoria é sugerida automaticamente pelo nome e pode ser alterada. Bebidas alcoólicas destiladas, embalagens e material de escritório não precisam de validade.';});
+    g.innerHTML='<div class="col-span-6">Item</div><div class="col-span-1">Un</div><div class="col-span-2">Qtd recebida</div><div class="col-span-2">Categoria</div>'; });
+  mb.querySelectorAll('p').forEach(p=>{if(/desconta o que já existe no estoque/.test(p.textContent))p.textContent='Dê entrada dos itens que chegaram: confira a quantidade. A categoria é sugerida automaticamente pelo nome e pode ser alterada. Bebidas alcoólicas destiladas, embalagens e material de escritório não precisam de validade.';});
 }
 const abrirAnt=window.abrirRequisicao;
 window.abrirRequisicao=function(){const r=abrirAnt.apply(this,arguments);ajustarCabecalho();setTimeout(ajustarCabecalho,60);return r;};
@@ -8581,7 +8581,7 @@ const salvarAnt=window.salvarRequisicao;
 window.salvarRequisicao=function(orig){
   const linhas=[...document.querySelectorAll('.rq-linha')].filter(r=>r.querySelector('.rq-nome').value.trim());
   for(const r of linhas){const n=r.querySelector('.rq-nome').value.trim(),c=r.querySelector('.rq-cat').value,v=r.querySelector('.rq-val');
-    if(!semValidade116(n,c)&&!v.value){alert('Informe a data de vencimento de "'+n+'".');v.focus();return;}
+    
     if(!(Number(r.querySelector('.rq-qtd').value)>0)){alert('Informe a quantidade que chegou de "'+n+'".');return;}}
   const extra=linhas.map(r=>{const n=r.querySelector('.rq-nome').value.trim(),c=r.querySelector('.rq-cat').value;const sv=semValidade116(n,c);
     return {categoria:c,semValidade:sv,validadeRec:sv?'':r.querySelector('.rq-val').value};});
