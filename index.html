@@ -5556,7 +5556,9 @@ const bl=document.createElement('button');bl.className='mo-bell';bl.type='button
 const u=document.createElement('span');u.className='mo-user';var _n='';try{_n=((typeof config!=='undefined'&&config&&config.nome)||'').trim()}catch(e){}if(_n){u.innerHTML='<b>'+_n.charAt(0).toUpperCase()+'</b>'+_n.replace(/[<>&]/g,'');h.appendChild(u)}}}
 function estoque(){const tb=$('#tbody-estoque');if(!tb||$('#mo-sum'))return;
 const btn=$('#tab-estoque button[onclick="abrirCadastroItem()"]'),row=$('#tab-estoque .inventory-list>div.flex');
-if(btn&&row){btn.innerHTML='<i class="fa-solid fa-plus"></i> Cadastrar novo item';btn.className='px-5 py-2.5 rounded-xl text-white text-sm font-semibold flex items-center gap-2 bg-brand-600';row.appendChild(btn)}
+if(btn&&row){btn.innerHTML='<i class="fa-solid fa-plus"></i> Cadastrar novo item';btn.className='px-5 py-2.5 rounded-xl text-white text-sm font-semibold flex items-center gap-2 bg-brand-600';row.appendChild(btn);
+let lb=$('button[onclick="abrirCadastroLote()"]');if(!lb&&typeof window.abrirCadastroLote==='function'){lb=document.createElement('button');lb.type='button';lb.setAttribute('onclick','abrirCadastroLote()');}
+if(lb){lb.innerHTML='<i class="fa-solid fa-table-list"></i> Cadastro em lote';lb.className='px-5 py-2.5 rounded-xl text-sm font-semibold flex items-center gap-2 bg-slate-200 dark:bg-slate-800';lb.style.display='';row.insertBefore(lb,btn)}}
 const s=document.createElement('div');s.id='mo-sum';tb.closest('table').parentElement.after(s);
 const upd=()=>{const r=$$('tr',tb).filter(x=>x.children.length>2),v=r.filter(x=>/VENCID/i.test(x.textContent)).length;
 s.innerHTML='<div><i class="fa-solid fa-cube"></i><span>Total de itens<b>'+r.length+'</b></span></div><div><i class="fa-solid fa-circle-check"></i><span>Itens ativos<b>'+(r.length-v)+'</b></span></div><div class="bad"><i class="fa-solid fa-triangle-exclamation"></i><span>Itens vencidos<b>'+v+'</b></span></div>';
