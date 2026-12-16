@@ -14,7 +14,7 @@ window.MODESK_APP="cozinha";})();</script><style>button[onclick="toggleTheme()"]
 <script>(function(){try{localStorage.setItem('modesk_senac_tema','light')}catch(e){}var h=document.documentElement;h.classList.remove('dark');new MutationObserver(function(){if(h.classList.contains('dark'))h.classList.remove('dark')}).observe(h,{attributes:true,attributeFilter:['class']});})();</script><style id="mo-boot">html:not(.mo-ready){background:#eaf6ec}html.dark:not(.mo-ready){background:#06140c}html:not(.mo-ready) body{visibility:hidden!important}@keyframes mo-fade{from{opacity:0}to{opacity:1}}html.mo-ready body{animation:mo-fade .25s ease both}@media(prefers-reduced-motion:reduce){html.mo-ready body{animation:none}}</style><noscript><style>html:not(.mo-ready) body{visibility:visible!important}</style></noscript><script>setTimeout(function(){document.documentElement.classList.add('mo-ready')},4500)</script><script>if(!localStorage.getItem('modesk_senac_tema')){document.documentElement.classList.remove('dark');localStorage.setItem('modesk_senac_tema','light');}</script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>COZINHA SENAC ALDEOTA — ESTOQUE — S.I.R.I.U.S. v88</title>
+<title>COZINHA SENAC ALDEOTA — ESTOQUE — S.I.R.I.U.S. v94</title>
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
 tailwind.config = { darkMode:'class', theme:{ extend:{ colors:{ brand:{50:'#fff7ed',100:'#ffedd5',500:'#f97316',600:'#ea580c',700:'#c2410c',dark:'#101318'} }, boxShadow:{soft:'0 18px 45px rgba(15,23,42,.10)', glow:'0 12px 28px rgba(234,88,12,.24)'} } } }
@@ -8765,5 +8765,965 @@ if(typeof add==='function')window.addLinhaReq=function(dados){
 };
 })();
 </script>
+<style id="rdm119-css">
+#modal-box:has(.r119-shell){max-width:1120px!important}
+.r119-shell{--r-green:#176b4d;--r-amber:#b45309;--r-red:#b91c1c;color:var(--c-text)}
+.r119-head{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:16px}.r119-head h3{margin:0;font-size:21px;color:var(--c-text)}.r119-head p{margin:5px 0 0;color:var(--c-muted);font-size:13px;line-height:1.5}
+.r119-stats{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}.r119-stat{padding:8px 11px;border:1px solid var(--c-line);border-radius:10px;background:var(--c-surface);font-size:12px;font-weight:700}.r119-stat.ok{color:#15803d}.r119-stat.pend{color:var(--r-amber)}.r119-stat.due{color:var(--r-red)}
+.r119-setup{display:grid;grid-template-columns:1fr 1.6fr;gap:12px;padding:14px;border:1px solid var(--c-line);border-radius:12px;background:var(--c-panel);margin-bottom:14px}.r119-setup label,.r119-field label{display:block;margin-bottom:5px;font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:var(--c-muted)}.r119-setup input,.r119-setup select,.r119-field input,.r119-field select{width:100%;min-height:40px;height:40px;padding:7px 10px;font-size:13px}.r119-destination-note{grid-column:1/-1;margin:0;font-size:12px;color:var(--c-muted);line-height:1.45}
+.r119-toolbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:12px 0}.r119-toolbar strong{margin-right:auto;font-size:14px}.r119-btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:38px;padding:8px 13px;border:1px solid var(--c-line);border-radius:9px;background:var(--c-surface);color:var(--c-text);font-size:12px;font-weight:800;cursor:pointer}.r119-btn:hover{transform:translateY(-1px)}.r119-btn.primary{background:#176b4d!important;border-color:#176b4d!important;color:#fff!important}.r119-btn.primary *{color:#fff!important}.r119-btn.warn{color:var(--r-red)}.r119-btn.small{min-height:32px;padding:5px 9px;font-size:11px}
+.r119-list{display:grid;gap:10px}.r119-item{border:1px solid var(--c-line);border-radius:12px;background:var(--c-surface);padding:13px}.r119-item.is-pending{border-color:rgba(180,83,9,.38);background:color-mix(in oklab,var(--c-surface) 94%,#f59e0b)}.r119-item.is-due{border-color:rgba(185,28,28,.55);box-shadow:inset 4px 0 #dc2626}.r119-item.is-done{opacity:.78}.r119-item-head{display:flex;align-items:flex-start;gap:10px;justify-content:space-between;flex-wrap:wrap}.r119-select{display:flex;align-items:flex-start;gap:9px;min-width:0;cursor:pointer}.r119-select input{width:18px;height:18px;min-height:18px;margin:2px 0 0;accent-color:var(--r-green);flex:none}.r119-name{display:block;font-size:14px;font-weight:800;color:var(--c-text);line-height:1.35}.r119-meta{display:block;margin-top:4px;font-size:11px;color:var(--c-muted);line-height:1.5}.r119-badge{display:inline-flex;align-items:center;border-radius:999px;padding:4px 8px;font-size:10px;font-weight:800;white-space:nowrap;background:var(--c-panel);color:var(--c-muted)}.r119-badge.ok{background:rgba(22,163,74,.12);color:#15803d}.r119-badge.pend{background:rgba(245,158,11,.14);color:var(--r-amber)}.r119-badge.no{background:rgba(220,38,38,.1);color:var(--r-red)}
+.r119-fields{display:grid;grid-template-columns:1fr 1.2fr 1fr 1.1fr 1.2fr;gap:8px;margin-top:12px}.r119-field{min-width:0}.r119-pending-help{margin:9px 0 0;font-size:11px;color:var(--c-muted)}.r119-item-actions{display:flex;justify-content:flex-end;margin-top:8px}.r119-footer{position:sticky;bottom:-24px;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:16px -24px -24px;padding:14px 24px;background:var(--c-surface);border-top:1px solid var(--c-line)}.r119-summary{font-size:12px;color:var(--c-muted);line-height:1.45}.r119-summary b{color:var(--c-text)}
+.r119-history{margin-top:18px;border-top:1px solid var(--c-line);padding-top:14px}.r119-history>summary{cursor:pointer;font-size:13px;font-weight:800}.r119-history-detail{margin-top:10px;padding:12px;border:1px solid var(--c-line);border-radius:10px;background:var(--c-panel)}.r119-history-detail h4{margin:0 0 5px;font-size:13px}.r119-history-detail p{margin:3px 0;font-size:11px;color:var(--c-muted)}.r119-table{width:100%;border-collapse:collapse;margin-top:10px;font-size:11px}.r119-table th,.r119-table td{padding:7px;border-bottom:1px solid var(--c-line);text-align:left}.r119-table th{color:var(--c-muted);font-size:9px;text-transform:uppercase}.r119-opinion{padding:14px;border:1px solid rgba(22,163,74,.35);border-radius:12px;background:rgba(22,163,74,.07);margin:12px 0}.r119-opinion h4{margin:0 0 6px;color:#15803d}.r119-opinion p{margin:4px 0;font-size:13px;line-height:1.5}
+.r119-alert{padding:14px 16px;margin-bottom:10px;border:1px solid rgba(220,38,38,.4);border-left:5px solid #dc2626;border-radius:12px;background:rgba(220,38,38,.06)}.r119-alert h3{margin:0 0 5px;color:var(--r-red);font-size:15px}.r119-alert p{margin:4px 0;font-size:12px}.r119-alert-row{display:flex;align-items:center;gap:10px;justify-content:space-between;flex-wrap:wrap;padding:9px 0;border-top:1px solid rgba(220,38,38,.15)}.r119-nav-badge{position:absolute;top:2px;right:2px;min-width:18px;height:18px;padding:0 4px;border-radius:9px;background:#dc2626;color:#fff!important;font-size:10px;line-height:18px;text-align:center;font-weight:800;opacity:1!important}
+@media(max-width:850px){.r119-fields{grid-template-columns:1fr 1fr}.r119-field:last-child{grid-column:1/-1}.r119-setup{grid-template-columns:1fr}.r119-destination-note{grid-column:auto}}@media(max-width:520px){.r119-fields{grid-template-columns:1fr}.r119-field:last-child{grid-column:auto}.r119-footer{bottom:-16px;margin:14px -16px -16px;padding:12px 16px}.r119-footer .r119-btn{width:100%}.r119-toolbar strong{width:100%}}
+</style>
+<script id="rdm119-recebimento-parcial">
+(function(){
+ const E=v=>String(v==null?'':v).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+ const Q=v=>JSON.stringify(String(v)).replace(/"/g,'&quot;');
+ const N=v=>{const n=Number(v||0);return Number.isFinite(n)?n:0};
+ const F=v=>String(Math.round(N(v)*1000)/1000).replace('.',',');
+ const hoje=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+ const fd=d=>{if(!d)return '—';const p=String(d).slice(0,10).split('-');return p.length===3?p[2]+'/'+p[1]+'/'+p[0]:d};
+ const reqs=()=>window.requisicoes||[],achar=num=>reqs().find(r=>r.num===num);
+ const aberto=r=>!['Fechada','Recebida','Conferida','Cancelada'].includes(r.status);
+ const stItem=(r,i)=>i.chegada||(['Fechada','Recebida','Conferida'].includes(r.status)?(N(i.recebido)>0?'confirmado':'faltou'):'aguardando');
+ const saldo=i=>Math.max(0,N(i.requisitar)-N(i.recebido));
+ const podeConferir=(r,i)=>aberto(r)&&['aguardando','pendente'].includes(stItem(r,i))&&saldo(i)>0;
+ const cursoDe=r=>cursos.find(c=>c.cid===r.cursoCid)||cursos.find(c=>c.nome===r.curso)||null;
+ const semVal=(i,cat)=>{try{return !!(window.semValidade116&&semValidade116(i.nome,cat||i.categoria))}catch(e){return false}};
+ function historico(i,evento){i.historico=Array.isArray(i.historico)?i.historico:[];i.historico.push(evento)}
+ function pendencias(){const out=[];reqs().forEach(r=>(r.itens||[]).forEach((i,k)=>{if(stItem(r,i)==='pendente'&&saldo(i)>0&&aberto(r))out.push({r,i,k,saldo:saldo(i)})}));return out}
+ function vencidas(){const h=hoje();return pendencias().filter(p=>p.i.previstoEm&&p.i.previstoEm<=h).sort((a,b)=>String(a.i.previstoEm).localeCompare(String(b.i.previstoEm)))}
+ window.rdm119Pendencias=pendencias;
+ function badge(st,due){if(st==='confirmado')return '<span class="r119-badge ok">Recebido</span>';if(st==='faltou')return '<span class="r119-badge no">Saldo cancelado</span>';if(st==='pendente')return '<span class="r119-badge '+(due?'no':'pend')+'">'+(due?'Conferência devida':'Entrega futura')+'</span>';return '<span class="r119-badge">A conferir</span>'}
+ function itemHtml(r,i,k){
+  const st=stItem(r,i),edit=podeConferir(r,i),rest=saldo(i),due=edit&&st==='pendente'&&i.previstoEm&&i.previstoEm<=hoje();
+  const cats=typeof CATEGORIAS!=='undefined'?[...CATEGORIAS]:['Geral'];if(i.categoria&&!cats.includes(i.categoria))cats.push(i.categoria);
+  const cod=i.codigoLote||(r.num+'-'+String(k+1).padStart(2,'0')),val=i.validadeRec||i.validadeRdm||i.validade||'',marcado=edit&&(st==='aguardando'||due);
+  return `<section class="r119-item ${st==='pendente'?'is-pending':''} ${due?'is-due':''} ${!edit?'is-done':''}" data-r119="${k}"><div class="r119-item-head"><label class="r119-select">${edit?`<input class="r119-check" type="checkbox" ${marcado?'checked':''} onchange="atualizarResumo119()" aria-label="Selecionar ${E(i.nome)}"/>`:'<i class="fa-solid fa-file-circle-check" style="margin-top:3px;color:var(--c-muted)"></i>'}<span><span class="r119-name">${E(i.nome)}</span><span class="r119-meta">Pedido: <b>${F(i.requisitar)} ${E(i.unidade||'')}</b> · Já recebido: <b>${F(i.recebido)}</b> · Saldo: <b>${F(rest)}</b>${i.previstoEm&&st==='pendente'?' · Previsão: <b>'+fd(i.previstoEm)+'</b>':''}</span></span></label>${badge(st,due)}</div>
+  ${edit?`<div class="r119-fields"><div class="r119-field"><label>Recebido agora</label><input class="r119-qtd" type="number" min="0" max="${rest}" step="any" inputmode="decimal" value="${rest}" oninput="atualizarResumo119()" aria-label="Quantidade recebida de ${E(i.nome)}"/></div><div class="r119-field"><label>Código / lote</label><input class="r119-lote" value="${E(cod)}" aria-label="Lote de ${E(i.nome)}"/></div><div class="r119-field"><label>Validade</label><input class="r119-validade" type="date" value="${E(val==='N/A'?'':val)}" aria-label="Validade de ${E(i.nome)}"/></div><div class="r119-field"><label>Categoria</label><select class="r119-categoria" aria-label="Categoria de ${E(i.nome)}">${cats.map(c=>`<option ${c===i.categoria?'selected':''}>${E(c)}</option>`).join('')}</select></div><div class="r119-field"><label>Data do restante</label><input class="r119-previsao" type="date" min="${hoje()}" value="${E(i.previstoEm||'')}" aria-label="Data prevista para o restante de ${E(i.nome)}"/></div></div><p class="r119-pending-help">Para receber só uma parte, informe a quantidade e a data do restante. Para deixar o item inteiro pendente, desmarque a seleção e informe a data.</p><div class="r119-item-actions"><button type="button" class="r119-btn warn small" onclick="cancelarSaldo119(${Q(r.num)},${k})"><i class="fa-solid fa-ban"></i> Fornecedor não atende o saldo</button></div>`:`<p class="r119-pending-help">${st==='confirmado'?'Recebimento concluído e conferido pelo estoque.':st==='faltou'?E(i.justificativa||'Saldo não atendido pelo fornecedor.'):'Item indisponível para conferência.'}</p>`}</section>`;
+ }
+ function parecerHtml(r,c,ix){const dest=c.destino&&c.destino.tipo==='curso'?'Curso: '+c.destino.nome:'Estoque geral';return `<div class="r119-history-detail"><h4>Parecer ${ix+1} — ${fd(c.dataChegada)}</h4><p>Conferido em ${new Date(c.em).toLocaleString('pt-BR')} · Destino: <b>${E(dest)}</b></p><p>${E(c.texto)}</p><table class="r119-table"><thead><tr><th>Item</th><th>Recebido</th><th>Pendente</th><th>Previsão</th></tr></thead><tbody>${(c.itens||[]).map(x=>`<tr><td>${E(x.nome)}</td><td>${F(x.recebido)} ${E(x.unidade)}</td><td>${F(x.pendente)} ${E(x.unidade)}</td><td>${fd(x.previstoEm)}</td></tr>`).join('')}</tbody></table></div>`}
+ window.conferirReq83=function(num){
+  const r=achar(num);if(!r)return;const ab=aberto(r),total=(r.itens||[]).reduce((s,i)=>s+N(i.requisitar),0),receb=(r.itens||[]).reduce((s,i)=>s+N(i.recebido),0),due=vencidas().filter(p=>p.r===r).length,destino=cursoDe(r),historico=Array.isArray(r.conferencias)?r.conferencias:[];
+  abrirModal(`<div class="r119-shell"><div class="r119-head"><div><h3><i class="fa-solid fa-clipboard-check"></i> Conferência de recebimento — RDM ${E(r.num)}</h3><p>Selecione o que chegou. Só as quantidades confirmadas serão movimentadas; o restante continuará pendente até a conferência informada.</p></div><span class="r119-badge ${ab?'pend':'ok'}">${ab?'Recebimento em andamento':'Recebimento concluído'}</span></div><div class="r119-stats"><span class="r119-stat">Pedido: ${F(total)}</span><span class="r119-stat ok">Recebido: ${F(receb)}</span><span class="r119-stat pend">Pendente: ${F(Math.max(0,total-receb))}</span>${due?`<span class="r119-stat due">${due} conferência(s) devida(s)</span>`:''}</div>
+  ${ab?`<div class="r119-setup"><div><label for="r119-data">Data desta chegada</label><input id="r119-data" type="date" value="${hoje()}"/></div><div><label for="r119-destino">Destino dos itens confirmados</label><select id="r119-destino"><option value="">Estoque geral — sem curso</option>${cursos.map(c=>`<option value="${E(c.cid)}" ${destino&&destino.cid===c.cid?'selected':''}>${E(c.nome)} — ${E(c.codigo)}</option>`).join('')}</select></div><p class="r119-destination-note" id="r119-destino-texto">${destino?'Os itens confirmados serão recebidos e registrados pelo estoque e, em seguida, remanejados automaticamente para este curso.':'Sem curso indicado, os itens confirmados ficarão disponíveis no estoque geral.'}</p></div><div class="r119-toolbar"><strong>Itens da RDM</strong><button class="r119-btn small" onclick="selecionarTodos119(true)">Selecionar todos</button><button class="r119-btn small" onclick="selecionarTodos119(false)">Limpar seleção</button></div>`:'<div class="r119-toolbar"><strong>Itens e histórico da RDM</strong></div>'}<div class="r119-list">${(r.itens||[]).map((i,k)=>itemHtml(r,i,k)).join('')}</div>
+  ${historico.length?`<details class="r119-history"><summary><i class="fa-solid fa-file-lines"></i> Pareceres de recebimento (${historico.length})</summary>${historico.map((c,ix)=>parecerHtml(r,c,ix)).join('')}</details>`:''}<div class="r119-footer"><div class="r119-summary" id="r119-resumo">${ab?'Revise as quantidades e as datas dos saldos.':'Esta RDM está fechada. Os pareceres ficam disponíveis acima.'}</div><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="r119-btn" onclick="fecharModal()">${ab?'Voltar':'Fechar'}</button>${ab&&((r.itens||[]).some(i=>podeConferir(r,i)))?`<button class="r119-btn primary" onclick="confirmarRecebimentoParcial119(${Q(r.num)})"><i class="fa-solid fa-check"></i> Confirmar selecionados e salvar pendências</button>`:''}</div></div></div>`,true);
+  const sel=document.getElementById('r119-destino');if(sel)sel.onchange=atualizarDestino119;atualizarResumo119();
+ };
+ window.abrirConferencia=window.conferirReq83;window.confirmarRecebimento25=window.conferirReq83;
+ window.atualizarDestino119=function(){const cid=(document.getElementById('r119-destino')||{}).value,c=cursos.find(x=>x.cid===cid),el=document.getElementById('r119-destino-texto');if(el)el.textContent=c?'Os itens confirmados serão recebidos e registrados pelo estoque e, em seguida, remanejados automaticamente para '+c.nome+'.':'Sem curso indicado, os itens confirmados ficarão disponíveis no estoque geral.'};
+ window.selecionarTodos119=function(v){document.querySelectorAll('#modal-box .r119-check').forEach(c=>c.checked=v);atualizarResumo119()};
+ window.atualizarResumo119=function(){const el=document.getElementById('r119-resumo');if(!el)return;const rows=[...document.querySelectorAll('#modal-box [data-r119]')].filter(b=>b.querySelector('.r119-check'));let sel=0,q=0,ag=0;rows.forEach(b=>{const c=b.querySelector('.r119-check');if(c.checked){sel++;q+=N(b.querySelector('.r119-qtd').value)}else ag++});el.innerHTML='<b>'+sel+'</b> item(ns) selecionado(s) · <b>'+F(q)+'</b> unidade(s) a confirmar · <b>'+ag+'</b> item(ns) inteiramente agendado(s)'};
+ function lancar(r,i,op,destino){
+  const itemMov={nome:i.nome,id:op.lote,validade:op.validade};if(typeof registrarMov==='function')try{registrarMov('Recebimento conferido pelo estoque — RDM '+r.num,itemMov,op.qtd,'Estoque')}catch(e){}
+  if(destino.tipo==='curso'){
+   const c=cursos.find(x=>x.cid===destino.cid);if(!c)throw new Error('O curso de destino não foi encontrado.');const ex=cursoItens.find(x=>x.cid===c.cid&&x.codigo===op.lote&&x.validade===op.validade&&x.nome===i.nome);
+   if(ex){ex.enviada=N(ex.enviada)+op.qtd;ex.reqNum=r.num;ex.chegouEm=op.chegada;ex.recebimentoConferido=true}else cursoItens.push({cid:c.cid,codigo:op.lote,nome:i.nome,categoria:op.categoria,unidade:i.unidade||'Un',validade:op.validade,entrada:op.chegada,enviada:op.qtd,devolvida:0,quando:new Date().toISOString(),reqNum:r.num,chegouEm:op.chegada,origem:'Recebimento conferido pelo estoque',recebimentoConferido:true});
+   if(typeof registrarMov==='function')try{registrarMov('Remanejamento automático após recebimento — RDM '+r.num,itemMov,op.qtd,c.nome)}catch(e){}
+  }else{
+   const alvo=estoque.find(e=>e.id===op.lote&&e.validade===op.validade&&e.nome===i.nome);if(alvo){alvo.qtd=N(alvo.qtd)+op.qtd;alvo.reqNum=r.num;alvo.chegouEm=op.chegada;alvo.recebimentoConferido=true}else estoque.unshift({id:op.lote,nome:i.nome,categoria:op.categoria,qtd:op.qtd,unidade:i.unidade||'Un',entrada:op.chegada,validade:op.validade,reqNum:r.num,chegouEm:op.chegada,recebimentoConferido:true});
+   if(typeof registrarMov==='function')try{registrarMov('Disponibilização no estoque geral — RDM '+r.num,itemMov,op.qtd,'Estoque')}catch(e){}
+  }
+ }
+ window.confirmarRecebimentoParcial119=function(num){
+  const r=achar(num);if(!r)return;const chegada=(document.getElementById('r119-data')||{}).value||hoje(),cid=(document.getElementById('r119-destino')||{}).value||'',curso=cursos.find(c=>c.cid===cid);if(cid&&!curso){alert('Selecione um curso de destino válido.');return}const destino=curso?{tipo:'curso',cid:curso.cid,nome:curso.nome}:{tipo:'estoque',nome:'Estoque geral'},blocos=[...document.querySelectorAll('#modal-box [data-r119]')].filter(b=>b.querySelector('.r119-check')),ops=[];
+  for(const b of blocos){
+   const k=Number(b.dataset.r119),i=r.itens[k];if(!podeConferir(r,i))continue;const selecionado=b.querySelector('.r119-check').checked,qtd=selecionado?N(b.querySelector('.r119-qtd').value):0,rest=saldo(i),prev=b.querySelector('.r119-previsao').value;
+   if(selecionado&&qtd<=0){alert('A quantidade recebida de '+i.nome+' deve ser maior que zero. Para agendar o item inteiro, desmarque a seleção.');return}if(qtd>rest+0.000001){alert('A quantidade de '+i.nome+' ultrapassa o saldo de '+F(rest)+' '+String(i.unidade||'')+'.');return}if(prev&&prev<hoje()){alert('A data do restante de '+i.nome+' não pode estar no passado.');return}if(qtd<rest-0.000001&&!prev){alert('Informe a data prevista para o restante de '+i.nome+'.');return}
+   let lote='',validade='',categoria='';if(selecionado){lote=b.querySelector('.r119-lote').value.trim();validade=b.querySelector('.r119-validade').value;categoria=b.querySelector('.r119-categoria').value;if(!lote){alert('Informe o código ou lote de '+i.nome+'.');return}if(!validade){if(semVal(i,categoria))validade='N/A';else{alert('Informe a validade de '+i.nome+'.');return}}}
+   ops.push({k,i,qtd,restante:Math.max(0,rest-qtd),previstoEm:qtd<rest-0.000001?prev:'',lote,validade,categoria,chegada,selecionado});
+  }
+  if(!ops.length){alert('Não há itens disponíveis para conferência.');return}r.cursoCid=curso?curso.cid:'';r.curso=curso?curso.nome:'';const parecerItens=[];let recebidoTotal=0,pendenteTotal=0;
+  ops.forEach(op=>{const i=op.i,antes=saldo(i);if(op.qtd>0){lancar(r,i,op,destino);i.recebido=N(i.recebido)+op.qtd;i.codigoLote=op.lote;i.validadeRec=op.validade;i.categoria=op.categoria;i.chegouEm=op.chegada;i.ultimoDestino=destino.nome;historico(i,{em:new Date().toISOString(),tipo:'recebido',quantidade:op.qtd,lote:op.lote,validade:op.validade,destino:destino.nome});recebidoTotal+=op.qtd}if(op.restante>0){i.chegada='pendente';i.previstoEm=op.previstoEm;i.justificativa=(op.qtd>0?'Recebimento parcial: ':'Recebimento agendado: ')+'faltam '+F(op.restante)+' '+(i.unidade||'')+' para '+fd(op.previstoEm);historico(i,{em:new Date().toISOString(),tipo:'pendente',quantidade:op.restante,previstoEm:op.previstoEm});pendenteTotal+=op.restante}else{i.chegada='confirmado';i.previstoEm='';i.justificativa=antes===op.qtd?'Recebimento integral conferido pelo estoque.':'Recebimento concluído após entrega parcial.'}parecerItens.push({nome:i.nome,unidade:i.unidade||'',recebido:op.qtd,pendente:op.restante,previstoEm:op.previstoEm,lote:op.lote})});
+  const ainda=(r.itens||[]).some(i=>podeConferir(r,i));r.status=ainda?'Recebimento parcial':'Fechada';r.ultimaConferenciaEm=new Date().toISOString();r.ultimoDestino=destino.nome;if(recebidoTotal>0)r.primeiraRecebidaEm=r.primeiraRecebidaEm||chegada;if(!ainda){r.fechadaEm=hoje();r.recebidaEm=r.recebidaEm||chegada;r.conferidaEm=new Date().toISOString()}
+  const texto=(recebidoTotal>0?'Material recebido e conferido pelo estoque: '+F(recebidoTotal)+' unidade(s). ':'Nenhuma quantidade recebida nesta etapa. ')+(destino.tipo==='curso'?'As quantidades confirmadas foram remanejadas para o curso '+destino.nome+'. ':'As quantidades confirmadas foram disponibilizadas no estoque geral. ')+(pendenteTotal>0?'Saldo de '+F(pendenteTotal)+' unidade(s) mantido como pendente, sem movimentação, até nova confirmação.':'Não há saldo pendente nesta RDM.');
+  r.conferencias=Array.isArray(r.conferencias)?r.conferencias:[];r.conferencias.push({em:new Date().toISOString(),dataChegada:chegada,destino,itens:parecerItens,recebidoTotal,pendenteTotal,fechada:!ainda,texto});try{salvarDados()}catch(e){alert('Não foi possível salvar o recebimento: '+e.message);return}try{renderEstoque()}catch(e){}try{renderCursos()}catch(e){}try{renderRequisicoes()}catch(e){}mostrarParecer119(r,r.conferencias.length-1);
+ };
+ function mostrarParecer119(r,ix){const c=r.conferencias[ix];if(!c)return;abrirModal(`<div class="r119-shell"><div class="r119-head"><div><h3><i class="fa-solid fa-file-circle-check"></i> Parecer de recebimento — RDM ${E(r.num)}</h3><p>O registro abaixo foi salvo no histórico da requisição.</p></div><span class="r119-badge ${c.fechada?'ok':'pend'}">${c.fechada?'RDM concluída':'Saldo pendente'}</span></div><div class="r119-opinion"><h4>Parecer do estoque</h4><p>${E(c.texto)}</p></div>${parecerHtml(r,c,ix)}<div class="r119-footer"><span class="r119-summary">As pendências não entraram no estoque nem no curso.</span><button class="r119-btn primary" onclick="fecharModal()">Concluir</button></div></div>`,true)}
+ window.cancelarSaldo119=function(num,k){const r=achar(num),i=r&&r.itens[k];if(!i||!podeConferir(r,i))return;const motivo=prompt('Informe o motivo pelo qual o fornecedor não atenderá o saldo de '+i.nome+':','Produto em falta no fornecedor');if(motivo===null)return;if(!motivo.trim()){alert('Informe o motivo do cancelamento.');return}const q=saldo(i);i.chegada='faltou';i.previstoEm='';i.justificativa=motivo.trim();i.motivoCancel=motivo.trim();i.canceladoEm=hoje();historico(i,{em:new Date().toISOString(),tipo:'cancelado',quantidade:q,motivo:motivo.trim()});r.status=(r.itens||[]).some(x=>podeConferir(r,x))?'Recebimento parcial':'Fechada';if(r.status==='Fechada'){r.fechadaEm=hoje();r.conferidaEm=new Date().toISOString()}salvarDados();renderRequisicoes();conferirReq83(num)};
+ const alertasAnt=window.requisicoesEmAlerta;window.requisicoesEmAlerta=function(){const map=new Map();try{(alertasAnt?alertasAnt():[]).forEach(r=>map.set(r.num,r))}catch(e){}vencidas().forEach(p=>map.set(p.r.num,p.r));return [...map.values()]};
+ const renderAnt=window.renderRequisicoes;window.renderRequisicoes=function(){if(renderAnt)renderAnt.apply(this,arguments);desenharAlertas119();badgeNav119()};
+ function desenharAlertas119(){const host=document.getElementById('req-alertas');if(!host)return;const due=vencidas(),nums=new Set(due.map(p=>p.r.num));let gerais=[];try{gerais=(alertasAnt?alertasAnt():[]).filter(r=>!nums.has(r.num))}catch(e){}host.innerHTML=(due.length?`<div class="r119-alert" role="alert"><h3><i class="fa-solid fa-bell"></i> ${due.length} item(ns) precisam de conferência agora</h3><p>A data prevista chegou. Confirme o recebimento ou informe uma nova data; nenhum saldo entra automaticamente.</p>${due.map(p=>`<div class="r119-alert-row"><span><b>RDM ${E(p.r.num)} · ${E(p.i.nome)}</b><br>${F(p.saldo)} ${E(p.i.unidade||'')} · previsto para ${fd(p.i.previstoEm)}${p.r.curso?' · destino: '+E(p.r.curso):' · destino: estoque geral'}</span><button class="r119-btn primary" onclick="conferirReq83(${Q(p.r.num)})">Conferir agora</button></div>`).join('')}</div>`:'')+(gerais.length?`<div class="border border-amber-400/40 bg-amber-500/10 rounded-xl px-4 py-3 text-sm font-bold text-amber-600 mb-2"><i class="fa-solid fa-truck"></i> ${gerais.length} RDM(s) com entrega original vencida ou para hoje.</div>`:'')}
+ function badgeNav119(){const b=document.querySelector('[data-side="requisicoes"]');if(!b)return;let el=document.getElementById('r119-nav-badge');const n=vencidas().length;if(!n){if(el)el.remove();return}if(!el){el=document.createElement('span');el.id='r119-nav-badge';el.className='r119-nav-badge';b.appendChild(el)}el.textContent=n;el.title=n+' conferência(s) de recebimento devida(s)'}
+ function cobrancaInicial119(){const due=vencidas();if(!due.length||!document.getElementById('modal-wrap'))return;const key='modesk_rdm119_cobranca_'+hoje();try{if(sessionStorage.getItem(key))return;sessionStorage.setItem(key,'1')}catch(e){}const grupos=[...new Map(due.map(p=>[p.r.num,p.r])).values()];abrirModal(`<div class="r119-shell"><div class="r119-head"><div><h3><i class="fa-solid fa-bell"></i> Conferência de recebimento pendente</h3><p>A data prevista de ${due.length} item(ns) chegou. O estoque só será movimentado depois da sua confirmação.</p></div></div><div class="r119-list">${due.map(p=>`<div class="r119-item is-due"><div class="r119-item-head"><div><div class="r119-name">RDM ${E(p.r.num)} · ${E(p.i.nome)}</div><div class="r119-meta">Saldo: ${F(p.saldo)} ${E(p.i.unidade||'')} · Previsto para ${fd(p.i.previstoEm)}</div></div><button class="r119-btn primary" onclick="conferirReq83(${Q(p.r.num)})">Conferir RDM</button></div></div>`).join('')}</div><div class="r119-footer"><span class="r119-summary">${grupos.length} RDM(s) com pendências devidas.</span><button class="r119-btn" onclick="fecharModal();switchTab('requisicoes')">Ver todas as pendências</button></div></div>`,true)}
+ window.rdm119Cobranca=cobrancaInicial119;function boot119(){try{renderRequisicoes()}catch(e){console.error(e)}setTimeout(cobrancaInicial119,500)}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',()=>setTimeout(boot119,650));else setTimeout(boot119,650);
+})();
+</script>
+<style id="cozinha-upgrade-visual-v90">
+/* Upgrade visual v90 — somente as telas de recebimento e detalhes do curso.
+   Nenhuma regra de estoque, recebimento, persistência ou movimentação é alterada. */
+#modal-box:has(.course-detail40),#modal-box:has(.r119-shell){
+ --u-surface:oklch(1 0 0);--u-panel:oklch(.977 .007 160);--u-line:oklch(.885 .015 160);
+ --u-ink:oklch(.28 .035 165);--u-muted:oklch(.49 .027 165);--u-green:oklch(.40 .075 165);
+ --u-soft:oklch(.95 .022 160);--u-coral:oklch(.60 .17 38);--u-danger:oklch(.49 .19 27);
+ --u-shadow:0 24px 90px oklch(.20 .025 165 / .24);
+ --c-surface:var(--u-surface);--c-panel:var(--u-panel);--c-panel-2:var(--u-panel);
+ --c-line:var(--u-line);--c-text:var(--u-ink);--c-muted:var(--u-muted);--c-lime-soft:var(--u-soft);
+ width:calc(100vw - 40px)!important;max-width:1600px!important;max-height:calc(100dvh - 40px)!important;
+ border:1px solid var(--u-line)!important;border-radius:16px!important;background:var(--u-surface)!important;
+ color:var(--u-ink)!important;box-shadow:var(--u-shadow)!important;scrollbar-gutter:stable;
+ font-family:'Manrope',system-ui,sans-serif!important;overscroll-behavior:contain;
+}
+#modal-wrap:has(.course-detail40),#modal-wrap:has(.r119-shell){padding:20px!important;align-items:center!important;background:oklch(.20 .025 165 / .48)!important}
+#modal-box:has(.course-detail40){padding:0!important;overflow:auto!important}
+#modal-box:has(.r119-shell){padding:20px 24px!important}
+#modal-box:has(.r119-shell>.r119-list){height:calc(100dvh - 40px)!important;overflow:hidden!important}
+#modal-box :is(.course-detail40,.r119-shell) :is(button,input,select):focus-visible{outline:2px solid var(--u-green)!important;outline-offset:3px}
+#modal-box :is(.course-detail40,.r119-shell) input,#modal-box :is(.course-detail40,.r119-shell) select{background:var(--u-surface)!important;color:var(--u-ink)!important;border:1px solid var(--u-line)!important;box-shadow:none!important;border-radius:8px!important}
+/* Conferência: cabeçalho e confirmação sempre à vista, lista com rolagem própria. */
+.r119-shell{--r-green:var(--u-green);--r-red:var(--u-danger);height:100%;min-height:0;display:flex;flex-direction:column;gap:0}
+.r119-head{flex:none;flex-wrap:nowrap;gap:16px;margin-bottom:10px;padding-bottom:12px;border-bottom:1px solid var(--u-line);align-items:center}
+.r119-head>div{min-width:0}.r119-head h3{font-family:'Manrope',system-ui,sans-serif!important;font-size:20px!important;font-weight:800!important;line-height:1.4;color:var(--u-ink)!important}
+.r119-head h3 i{color:var(--u-green);margin-right:6px}.r119-head p{font-size:12px!important;line-height:1.5;max-width:1100px;margin-top:4px}
+.r119-stats{flex:none;gap:8px;margin-bottom:10px}.r119-stat{padding:6px 12px;border-radius:7px;font-size:12px;background:var(--u-panel);font-variant-numeric:tabular-nums}
+.r119-setup{flex:none;grid-template-columns:minmax(190px,.7fr) minmax(0,1.8fr);gap:6px 16px;padding:10px 14px;margin-bottom:8px;border-radius:10px;background:var(--u-panel)}
+.r119-setup label,.r119-field label{font-size:10px!important;letter-spacing:.035em;color:var(--u-muted)!important;margin-bottom:4px}
+.r119-setup input,.r119-setup select,.r119-field input,.r119-field select{height:34px!important;min-height:34px!important;padding:5px 9px!important;font-size:12px!important}
+.r119-destination-note{font-size:11px;line-height:1.4}.r119-toolbar{flex:none;margin:4px 0 8px;gap:6px}.r119-toolbar strong{font-size:13px;color:var(--u-ink)}
+.r119-list{flex:1;min-height:0;overflow:auto;align-content:start;gap:8px;padding:1px 6px 6px 1px;scrollbar-gutter:stable;overscroll-behavior:contain}
+.r119-item{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px;padding:10px 12px;border-radius:10px;border:1px solid var(--u-line);background:var(--u-surface);box-shadow:0 2px 6px oklch(.20 .02 165 / .025)}
+.r119-item-head,.r119-fields{grid-column:1/-1}.r119-item-head{align-items:center;gap:8px;flex-wrap:nowrap}.r119-select{align-items:center;gap:8px;min-width:0}.r119-select>span{min-width:0}
+.r119-name{font-size:13px;line-height:1.35;font-weight:800;overflow-wrap:anywhere}.r119-meta{font-size:10px;margin-top:2px;line-height:1.4;font-variant-numeric:tabular-nums}
+.r119-fields{grid-template-columns:minmax(88px,.65fr) minmax(110px,1.1fr) minmax(130px,1fr) minmax(120px,1.15fr) minmax(135px,1fr);gap:8px;margin-top:7px}
+.r119-pending-help{font-size:10px;line-height:1.45;margin:7px 0 0;align-self:center;color:var(--u-muted)}
+.r119-item-actions{margin-top:6px;align-items:center}.r119-badge{font-size:9px;padding:4px 8px;letter-spacing:.02em;flex:none}
+.r119-btn{min-height:34px;padding:6px 12px;border-radius:8px;font-size:11px;box-shadow:none!important;transition:background-color .15s,border-color .15s!important}
+.r119-btn:hover{transform:none!important;background:var(--u-soft);border-color:var(--u-green)}
+.r119-btn.small{min-height:28px;padding:4px 8px;font-size:10px}.r119-btn.primary{background:var(--u-green)!important;border-color:var(--u-green)!important;color:var(--u-surface)!important}
+.r119-btn.primary:hover{filter:brightness(1.12)}.r119-btn.warn{color:var(--u-danger);background:var(--u-surface)}
+.r119-footer{flex:none;position:static!important;bottom:auto!important;margin:8px 0 0!important;padding:12px 0 0!important;gap:12px;background:var(--u-surface);border-top:1px solid var(--u-line);flex-wrap:nowrap}
+.r119-summary{font-size:11px;line-height:1.5}.r119-footer>div:last-child{flex:none}.r119-footer .primary{min-height:38px;font-size:12px}
+.r119-history{flex:none;max-height:160px;overflow:auto;margin-top:8px;padding-top:8px}
+/* Curso: largura ampliada, identidade limpa e tabelas de alta densidade. */
+#modal-box .course-detail40-head{position:sticky!important;top:0;z-index:5;padding:16px 24px!important;background:var(--u-surface)!important;color:var(--u-ink)!important;border-bottom:1px solid var(--u-line)!important;box-shadow:0 3px 10px oklch(.20 .02 165 / .04)!important;backdrop-filter:none!important}
+#modal-box .course-detail40-head h3{font-size:21px!important;font-weight:800;color:var(--u-ink)!important;font-family:'Manrope',system-ui,sans-serif!important}
+#modal-box .course-detail40-icon{background:var(--u-soft)!important;color:var(--u-green)!important;width:42px!important;height:42px!important;flex-basis:42px!important;border-color:var(--u-line)!important;border-radius:10px!important;box-shadow:none!important}
+#modal-box .course-detail40-eyebrow,#modal-box .course-detail40-section-label{font-family:'Manrope',system-ui,sans-serif!important;font-size:9px!important;font-weight:800;letter-spacing:.11em;color:var(--u-muted)}
+#modal-box .course-detail40-close{color:var(--u-muted)!important;background:var(--u-panel)!important;border-color:var(--u-line)!important}
+#modal-box .course-detail40-meta{grid-template-columns:1.3fr .7fr 1fr!important;background:var(--u-panel)!important}
+#modal-box .course-detail40-meta>div{min-height:54px!important;padding:9px 24px!important}
+#modal-box .course-detail40-meta p:first-child{font-family:'Manrope',system-ui,sans-serif!important;font-size:9px!important}
+#modal-box .course-detail40-actions{display:flex!important;flex-wrap:wrap;gap:7px!important;margin:12px 24px!important;padding-bottom:12px!important}
+#modal-box .course-detail40-actions button{min-height:32px!important;border-radius:7px!important;font-size:11px!important}
+#modal-box .course-detail40-actions button:first-child{background:var(--u-green)!important;color:var(--u-surface)!important}
+#modal-box .course-detail40-actions button:nth-child(3){background:var(--u-danger)!important;color:var(--u-surface)!important}
+#modal-box .course-detail40-actions .uc38{background:var(--u-soft)!important;color:var(--u-green)!important}
+#modal-box .course-detail40-section-head,#modal-box .cv-monitor>.course-detail40-section-head{margin:12px 24px 8px!important;align-items:center!important}
+#modal-box .course-detail40-section-head h4{font-size:14px!important;font-weight:800}
+#modal-box .course-detail40-table{margin:0 24px 16px!important;border:1px solid var(--u-line)!important;border-radius:10px!important;background:var(--u-surface)!important}
+#modal-box .course-detail40-table table{min-width:760px!important;table-layout:auto;font-size:12px!important}
+#modal-box .course-detail40-table th{height:34px!important;padding:7px 12px!important;font-size:10px!important;background:var(--u-green)!important;color:var(--u-surface)!important;text-transform:none;letter-spacing:.02em}
+#modal-box .course-detail40-table td{padding:7px 12px!important;vertical-align:middle;line-height:1.4;border-color:var(--u-line)!important}
+#modal-box .course-detail40-table td:first-child{width:42%;white-space:normal;overflow-wrap:anywhere}
+#modal-box .course-detail40-table td:not(:first-child){font-variant-numeric:tabular-nums}
+#modal-box .course-detail40-table td:last-child{white-space:nowrap}
+#modal-box .course-detail40-table tbody tr:nth-child(even){background:var(--u-panel)!important}
+#modal-box .course-detail40-table tbody tr:hover{background:var(--u-soft)!important}
+#modal-box .course-detail40-table td button{padding:5px 8px!important;min-height:28px;border-radius:6px!important;font-size:10px!important}
+#modal-box .cv-monitor{margin:14px 0 0!important;padding:8px 0 12px!important;background:var(--u-panel)!important}
+#modal-box .au57{margin:12px 24px 16px!important;border-radius:10px;background:var(--u-panel)!important}
+#modal-box .au57-top{padding:12px 14px!important}#modal-box .au57-card{border-radius:8px!important}
+#modal-box .au57-card-h{padding:9px 12px!important}#modal-box .au57-card table td{padding:6px 10px!important;font-size:12px}
+#modal-box .course-detail40-note{margin:10px 24px!important}
+@media(min-width:1600px){.r119-list{grid-template-columns:repeat(2,minmax(0,1fr))}.r119-item{grid-template-columns:minmax(0,1fr)}.r119-pending-help,.r119-item-actions{grid-column:1/-1}.r119-item-actions{justify-content:flex-end}}
+@media(max-width:1000px){.r119-item{grid-template-columns:1fr}.r119-pending-help,.r119-item-actions{grid-column:1/-1}.r119-fields{grid-template-columns:repeat(3,minmax(0,1fr))}.r119-field:last-child{grid-column:auto}.r119-head{align-items:flex-start;flex-wrap:wrap;gap:6px}.r119-footer{flex-wrap:wrap}.r119-footer>div:last-child{flex:1;justify-content:flex-end}}
+@media(max-width:700px){
+ #modal-wrap:has(.course-detail40),#modal-wrap:has(.r119-shell){padding:8px!important}
+ #modal-box:has(.course-detail40),#modal-box:has(.r119-shell){width:calc(100vw - 16px)!important;max-width:calc(100vw - 16px)!important;max-height:calc(100dvh - 16px)!important;border-radius:12px!important}
+ #modal-box:has(.r119-shell){padding:12px!important}#modal-box:has(.r119-shell>.r119-list){height:calc(100dvh - 16px)!important}
+ .r119-head h3{font-size:16px!important}.r119-head p{font-size:11px!important}.r119-head{padding-bottom:8px;margin-bottom:8px}
+ .r119-setup{grid-template-columns:1fr 1fr;gap:6px;padding:8px}.r119-destination-note{grid-column:1/-1;font-size:10px}
+ .r119-fields{grid-template-columns:repeat(2,minmax(0,1fr))}.r119-field:last-child{grid-column:1/-1}
+ .r119-toolbar strong{width:auto}.r119-item{padding:9px}.r119-name{font-size:12px}.r119-item-head{align-items:flex-start}
+ .r119-footer{gap:6px;padding-top:8px!important}.r119-footer>div:last-child{flex-wrap:nowrap!important;width:100%}.r119-footer .r119-btn{width:auto!important}.r119-footer .primary{flex:1;font-size:10px;min-height:36px}
+ #modal-box .course-detail40-head{padding:12px 14px!important}#modal-box .course-detail40-head h3{font-size:18px!important}
+ #modal-box .course-detail40-meta{grid-template-columns:1fr 1fr!important}#modal-box .course-detail40-meta>div{padding:8px 14px!important}
+ #modal-box .course-detail40-actions{margin:10px 14px!important}#modal-box .course-detail40-actions button{width:auto!important}
+ #modal-box .course-detail40-section-head,#modal-box .cv-monitor>.course-detail40-section-head{margin:10px 14px 8px!important}
+ #modal-box .course-detail40-table{margin:0 14px 12px!important}#modal-box .au57{margin:10px 14px 12px!important}
+ #modal-box .course-detail40-note{margin:10px 14px!important}
+}
+@media(prefers-reduced-motion:reduce){#modal-box:has(.course-detail40),#modal-box:has(.r119-shell){animation:none!important;scroll-behavior:auto!important}}
+/* Contraste das ações, independentemente da ordem dos botões adicionados pelo sistema. */
+body:has(#modal-wrap:not(.hidden) .r119-shell) #sabi-fab,
+body:has(#modal-wrap:not(.hidden) .course-detail40) #sabi-fab{display:none!important}
+#modal-box .course-detail40-actions button[onclick*="abrirCadastroCurso"]{background:var(--u-panel)!important;color:var(--u-ink)!important;border:1px solid var(--u-line)!important}
+#modal-box .course-detail40-actions button[onclick*="encerrarCurso"]{background:var(--u-danger)!important;color:var(--u-surface)!important}
+#modal-box .course-detail40-table td button{background:var(--u-soft)!important;color:var(--u-green)!important;border:1px solid var(--u-line)!important}
+#modal-box .course-detail40-table td button:disabled,#modal-box .course-detail40-table td button.pointer-events-none{color:var(--u-muted)!important;opacity:.55!important}
+#modal-box .course-detail40-actions button:disabled{color:var(--u-muted)!important;background:var(--u-panel)!important;opacity:.65!important}
+
+</style>
+<style id="sirius-v91-referencias">
+/* v91 — composição inspirada nas referências; funções e dados preservados. */
+#modal-box:has(.course-detail40),#modal-box:has(.r119-shell){--ref-accent:var(--u-green);border-radius:18px!important;max-width:1560px!important}
+#modal-box:has(.r119-shell){padding:0!important;overflow:hidden!important}
+#modal-box .r119-shell{background:var(--u-surface);height:100%;overflow:hidden}
+#modal-box .r119-head,#modal-box .course-detail40-head{position:relative!important;isolation:isolate;background:linear-gradient(120deg,var(--u-surface),var(--u-soft))!important;border-bottom:1px solid var(--u-line)!important;padding:24px 28px!important;margin:0!important;box-shadow:none!important;min-height:100px}
+#modal-box .r119-head:before,#modal-box .course-detail40-head:before{content:"";position:absolute;top:0;left:0;bottom:0;width:5px;background:var(--u-coral);z-index:-1}
+#modal-box .r119-head h3{display:flex;align-items:center;gap:16px;font-size:24px!important;letter-spacing:-.025em;line-height:1.25}
+#modal-box .r119-head h3 i,#modal-box .course-detail40-icon{display:grid;place-items:center;width:52px!important;height:52px!important;min-width:52px!important;flex-basis:52px!important;border:0!important;border-radius:14px!important;color:var(--u-surface)!important;background:var(--u-coral)!important;font-size:24px!important;box-shadow:none!important;margin:0!important}
+#modal-box .r119-head p{margin:8px 0 0 68px;max-width:840px;font-size:12px!important;color:var(--u-muted)!important}
+#modal-box .r119-head>.r119-badge{background:var(--u-green)!important;color:var(--u-surface)!important;padding:9px 14px!important;font-size:11px!important;border-radius:999px;white-space:nowrap}
+#modal-box .course-detail40-identity{gap:18px!important}
+#modal-box .course-detail40-identity>div:last-child{border-left:1px solid var(--u-line);padding-left:18px;min-width:0}
+#modal-box .course-detail40-head h3{font-size:28px!important;line-height:1.25;letter-spacing:-.03em;color:var(--u-ink)!important}
+#modal-box .course-detail40-eyebrow{color:var(--u-green)!important;margin-bottom:4px;font-size:10px!important}
+#modal-box .course-detail40-head .text-xs{font-size:13px!important;margin-top:4px}
+#modal-box .course-detail40-close{width:36px!important;height:36px!important;flex:none;border:1px solid var(--u-line)!important;border-radius:10px!important;background:var(--u-surface)!important}
+#modal-box .course-detail40-meta{margin:18px 28px!important;gap:14px!important;background:transparent!important;grid-template-columns:1.4fr .8fr 1fr!important;border:0!important;padding:0!important}
+#modal-box .course-detail40-meta>div{min-height:76px!important;border:1px solid var(--u-line)!important;border-radius:12px!important;padding:14px 18px!important;background:var(--u-panel)!important;position:relative}
+#modal-box .course-detail40-meta>div p:first-child{font-size:11px!important;text-transform:none;letter-spacing:0;color:var(--u-muted)!important}
+#modal-box .course-detail40-meta>div p:last-child{font-size:17px!important;font-weight:800!important;color:var(--u-ink)!important;margin-top:4px}
+#modal-box .course-detail40-actions{margin:0 28px 18px!important;gap:10px!important;border-bottom:0!important;padding:0!important}
+#modal-box .course-detail40-actions button{min-height:42px!important;padding:9px 16px!important;font-size:12px!important;border-radius:10px!important;border:1px solid var(--u-line)!important;box-shadow:none!important}
+#modal-box .course-detail40-actions button[onclick*="abrirInsercao"]{background:var(--u-green)!important;color:var(--u-surface)!important;border-color:var(--u-green)!important}
+#modal-box .course-detail40-actions button[onclick*="encerrarCurso"]{border-color:var(--u-danger)!important}
+#modal-box .au57{margin:18px 28px 24px!important;background:var(--u-surface)!important;border-radius:14px!important;border:1px solid var(--u-line)!important}
+#modal-box .au57-top{padding:16px 18px!important;background:var(--u-panel)!important;gap:14px}
+#modal-box .au57-top h4{font-size:18px!important;color:var(--u-ink)!important;letter-spacing:-.02em}
+#modal-box .au57-top h4 i{margin-right:9px;color:var(--u-green)}
+#modal-box .au57-top p{font-size:12px!important;margin-top:4px}
+#modal-box .au57-tabs{padding:14px 16px!important;gap:10px!important;background:var(--u-surface)!important}
+#modal-box .au57-tab{min-width:140px;border-radius:10px!important;padding:10px 16px!important;align-items:center!important;background:var(--u-panel)!important;box-shadow:none!important}
+#modal-box .au57-tab b{font-size:13px!important}#modal-box .au57-tab small{font-size:11px!important}
+#modal-box .au57-tab.on{background:var(--u-green)!important;color:var(--u-surface)!important;border-color:var(--u-green)!important}
+#modal-box .au57-tab.on small{color:var(--u-surface)!important;opacity:.85}
+#modal-box .au57-tab.add{background:var(--u-surface)!important;color:var(--u-green)!important}
+#modal-box .au57-body{padding:14px 16px!important}#modal-box .au57-card{border-radius:10px!important;margin-bottom:14px}
+#modal-box .au57-card-h{padding:13px 16px!important;background:var(--u-panel)!important;gap:14px}
+#modal-box .au57-num{width:40px;height:40px;background:var(--u-soft)!important;color:var(--u-green)!important;font-size:20px}
+#modal-box .au57-card-h .t b{font-size:15px!important}#modal-box .au57-card-h .t small{font-size:12px}
+#modal-box .au57-card th{background:var(--u-green)!important;color:var(--u-surface)!important;padding:10px 16px!important;font-family:'Manrope',system-ui,sans-serif!important;font-size:12px!important;letter-spacing:0!important;text-transform:none!important}
+#modal-box .au57-card table td{padding:9px 16px!important;font-size:13px!important;line-height:1.4}
+#modal-box .au57-card table th:first-child{width:65%}#modal-box .au57-card table th:nth-child(2){width:19%}
+#modal-box .au57-btn{min-height:38px;border-radius:9px!important;padding:8px 12px!important;font-size:12px!important}
+#modal-box .au57-card tbody tr:nth-child(even){background:var(--u-panel)!important}
+/* Conferência: resumo amplo, linhas claras e campos recentes mantidos. */
+#modal-box .r119-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px!important;padding:18px 28px 14px;margin:0!important;background:var(--u-surface)}
+#modal-box .r119-stat{display:flex;align-items:center;min-height:68px;padding:16px 20px!important;border-radius:12px!important;border:1px solid var(--u-line);font-size:17px!important;font-weight:800;background:var(--u-green)!important;color:var(--u-surface)!important;line-height:1.4}
+#modal-box .r119-stat.ok{background:var(--u-soft)!important;color:var(--u-green)!important}
+#modal-box .r119-stat.pend,#modal-box .r119-stat.due{background:oklch(.97 .025 80)!important;color:oklch(.47 .10 65)!important}
+#modal-box .r119-stat.due{grid-column:1/-1;min-height:40px;font-size:12px!important;padding:9px 16px!important}
+#modal-box .r119-setup{margin:0 28px 14px!important;padding:14px 18px!important;border:1px solid var(--u-line);border-radius:12px!important;gap:8px 20px!important;grid-template-columns:minmax(200px,.7fr) minmax(0,1.8fr)}
+#modal-box .r119-setup label,#modal-box .r119-field label{font-size:11px!important;text-transform:none!important;letter-spacing:0!important;font-family:'Manrope',system-ui,sans-serif!important}
+#modal-box .r119-setup input,#modal-box .r119-setup select{height:40px!important;font-size:13px!important}
+#modal-box .r119-destination-note{font-size:11px!important;line-height:1.5}
+#modal-box .r119-toolbar{padding:12px 28px!important;margin:0!important;border-top:1px solid var(--u-line);border-bottom:1px solid var(--u-line);background:var(--u-panel);gap:10px!important}
+#modal-box .r119-toolbar strong{font-size:14px!important;margin-right:auto}
+#modal-box .r119-list{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:0!important;padding:0 28px!important;scrollbar-gutter:stable;min-height:120px}
+#modal-box .r119-item{border:0!important;border-bottom:1px solid var(--u-line)!important;border-radius:0!important;padding:16px 0!important;box-shadow:none!important;background:var(--u-surface)!important;gap:8px 14px!important}
+#modal-box .r119-item.is-pending{background:oklch(.985 .018 85)!important}#modal-box .r119-item.is-due{border-left:3px solid var(--u-danger)!important;padding-left:12px!important}
+#modal-box .r119-name{font-size:15px!important;font-weight:800;line-height:1.4}#modal-box .r119-meta{font-size:11px!important;line-height:1.5}
+#modal-box .r119-select{gap:14px!important}.r119-check{accent-color:var(--u-green);width:20px!important;height:20px!important;min-height:20px!important;flex:none;border-radius:5px!important}
+#modal-box .r119-fields{gap:10px!important;margin:0!important}#modal-box .r119-field{min-width:0;padding-left:12px;border-left:1px solid var(--u-line)}
+#modal-box .r119-field input,#modal-box .r119-field select{height:38px!important;font-size:12px!important;width:100%;min-width:0}
+#modal-box .r119-badge{font-size:10px!important;white-space:nowrap}
+#modal-box .r119-pending-help{font-size:11px!important;margin:0!important;line-height:1.6}
+#modal-box .r119-item-actions{margin:0!important}#modal-box .r119-btn{min-height:40px!important;font-size:12px!important;border-radius:10px!important;padding:8px 14px!important;font-weight:800}
+#modal-box .r119-btn.small{min-height:34px!important;font-size:11px!important;padding:7px 12px!important}
+#modal-box .r119-btn.warn{border:1px solid var(--u-danger)!important;color:var(--u-danger)!important;background:oklch(.97 .015 27)!important}
+#modal-box .r119-footer{padding:16px 28px!important;margin:0!important;background:var(--u-panel)!important;border-top:1px solid var(--u-line)!important;gap:14px!important}
+#modal-box .r119-summary{font-size:12px!important;line-height:1.6}
+#modal-box .r119-footer .primary{font-size:12px!important;min-height:44px!important}
+#modal-box .r119-history{margin:12px 28px!important}
+#modal-box .r119-opinion,#modal-box .r119-history-detail{margin:16px 28px!important}
+@media(min-width:1150px){
+ #modal-box .r119-item{grid-template-columns:minmax(240px,.8fr) minmax(0,1.65fr)!important;align-items:center}
+ #modal-box .r119-item-head{grid-column:1!important;flex-wrap:wrap!important;align-items:flex-start;gap:7px}
+ #modal-box .r119-item-head>.r119-badge{margin-left:34px}
+ #modal-box .r119-fields{grid-column:2!important;grid-template-columns:.6fr .95fr 1fr 1fr 1fr!important}
+ #modal-box .r119-pending-help{grid-column:1/-1!important;margin-left:34px!important}
+ #modal-box .r119-item-actions{grid-column:1/-1!important;justify-content:flex-end}
+}
+@media(max-width:1149px){#modal-box .r119-fields{grid-template-columns:repeat(3,minmax(0,1fr))!important;margin-top:8px!important}#modal-box .r119-item{grid-template-columns:minmax(0,1fr)!important}#modal-box .r119-pending-help,#modal-box .r119-item-actions{grid-column:1/-1!important}}
+@media(max-width:700px){
+ #modal-box .r119-head,#modal-box .course-detail40-head{padding:18px 16px!important;min-height:90px}
+ #modal-box .r119-head{flex-wrap:wrap!important;gap:10px}
+ #modal-box .r119-head h3{font-size:18px!important;gap:10px}#modal-box .r119-head h3 i,#modal-box .course-detail40-icon{width:40px!important;height:40px!important;min-width:40px!important;flex-basis:40px!important;font-size:19px!important;border-radius:10px!important}
+ #modal-box .r119-head p{margin:7px 0 0!important;font-size:11px!important}
+ #modal-box .course-detail40-head h3{font-size:22px!important}#modal-box .course-detail40-identity{gap:10px!important}#modal-box .course-detail40-identity>div:last-child{padding-left:10px}
+ #modal-box .course-detail40-meta{margin:14px 16px!important;grid-template-columns:1fr 1fr!important;gap:8px!important}#modal-box .course-detail40-meta>div:first-child{grid-column:1/-1}#modal-box .course-detail40-meta>div{padding:12px!important}#modal-box .course-detail40-meta>div p:last-child{font-size:15px!important}
+ #modal-box .course-detail40-actions{margin:0 16px 14px!important;gap:7px!important}#modal-box .course-detail40-actions button{padding:8px 12px!important;min-height:38px!important;font-size:11px!important}
+ #modal-box .au57{margin:14px 16px!important}#modal-box .au57-top{padding:14px!important}#modal-box .au57-top h4{font-size:16px!important}
+ #modal-box .au57-tabs{padding:12px!important}#modal-box .au57-tab{min-width:125px}#modal-box .au57-body{padding:10px!important}#modal-box .au57-card{overflow-x:auto!important}#modal-box .au57-card table{min-width:540px}
+ #modal-box .r119-stats{padding:12px 16px!important;gap:8px!important}#modal-box .r119-stat{min-height:58px;font-size:12px!important;padding:10px!important}
+ #modal-box .r119-setup{margin:0 16px 12px!important;padding:12px!important;grid-template-columns:minmax(0,1fr)!important}#modal-box .r119-destination-note{grid-column:1!important}
+ #modal-box .r119-toolbar{padding:10px 16px!important;flex-wrap:wrap}#modal-box .r119-list{padding:0 16px!important}
+ #modal-box .r119-fields{grid-template-columns:repeat(2,minmax(0,1fr))!important}#modal-box .r119-field:last-child{grid-column:1/-1}
+ #modal-box .r119-footer{padding:12px 16px!important;flex-wrap:wrap!important}#modal-box .r119-footer>div:last-child{width:100%;display:flex!important;flex-wrap:wrap!important}#modal-box .r119-footer .primary{white-space:normal!important;line-height:1.5;font-size:11px!important}
+ #modal-box .r119-history,#modal-box .r119-opinion,#modal-box .r119-history-detail{margin:12px 16px!important}
+}
+/* A altura pertence à janela, não ao conteúdo rolável. */
+#modal-box:has(.r119-shell .r119-list){height:calc(100dvh - 40px)!important;display:flex!important;flex-direction:column!important}
+#modal-box:has(.r119-shell .r119-list)>.r119-shell{flex:1;min-height:0;height:auto!important}
+@media(max-width:700px){#modal-box:has(.r119-shell .r119-list){height:calc(100dvh - 16px)!important}#modal-box .r119-footer>div:last-child{flex:none!important}#modal-box .r119-list{min-height:70px!important}}
+
+</style>
+<style id="cozinha-v92-visual-profissional">
+/* v92 — acabamento visual das janelas de curso e recebimento.
+   Somente apresentação: comandos, cálculos, dados e persistência permanecem intactos. */
+#modal-box:has(.course-detail40),#modal-box:has(.r119-shell){
+ --v92-night:oklch(.225 .028 165);--v92-night-2:oklch(.29 .045 165);
+ --v92-ink:oklch(.255 .026 165);--v92-muted:oklch(.50 .025 165);
+ --v92-paper:oklch(.985 .006 145);--v92-panel:oklch(.955 .012 150);
+ --v92-line:oklch(.875 .018 155);--v92-green:oklch(.39 .085 163);
+ --v92-green-deep:oklch(.30 .065 165);--v92-lime:oklch(.82 .18 116);
+ --v92-lime-soft:oklch(.94 .045 120);--v92-coral:oklch(.61 .18 38);
+ --v92-red:oklch(.50 .18 27);--v92-red-soft:oklch(.965 .025 27);
+ --v92-amber:oklch(.52 .11 70);--v92-amber-soft:oklch(.965 .035 85);
+ --v92-on-dark:oklch(.98 .008 120);--v92-on-dark-muted:oklch(.79 .025 145);
+ --u-surface:var(--v92-paper);--u-panel:var(--v92-panel);--u-line:var(--v92-line);
+ --u-ink:var(--v92-ink);--u-muted:var(--v92-muted);--u-green:var(--v92-green);
+ --u-soft:var(--v92-lime-soft);--u-coral:var(--v92-coral);--u-danger:var(--v92-red);
+ --c-surface:var(--v92-paper);--c-panel:var(--v92-panel);--c-line:var(--v92-line);
+ --c-text:var(--v92-ink);--c-muted:var(--v92-muted);--c-lime:var(--v92-green);
+ --c-lime-soft:var(--v92-lime-soft);--c-alert:var(--v92-red);
+ width:calc(100vw - 48px)!important;max-width:1440px!important;
+ max-height:calc(100dvh - 48px)!important;border:1px solid oklch(.8 .025 155 / .75)!important;
+ border-radius:24px!important;background:var(--v92-paper)!important;color:var(--v92-ink)!important;
+ box-shadow:0 32px 100px oklch(.14 .025 165 / .34),0 3px 14px oklch(.14 .025 165 / .10)!important;
+ font-family:'Manrope',system-ui,sans-serif!important;overflow:hidden!important;
+ animation:v92-modal-in .28s cubic-bezier(.16,1,.3,1) both!important;
+}
+#modal-box:has(.course-detail40){overflow:auto!important;scrollbar-gutter:stable}
+#modal-box:has(.r119-shell){height:calc(100dvh - 48px)!important;padding:0!important}
+#modal-wrap:has(.course-detail40),#modal-wrap:has(.r119-shell){
+ padding:24px!important;background:oklch(.15 .022 165 / .66)!important;
+ backdrop-filter:blur(10px)!important;
+}
+#modal-box :is(.course-detail40,.r119-shell) :is(button,input,select,textarea){font-family:'Manrope',system-ui,sans-serif!important}
+#modal-box :is(.course-detail40,.r119-shell) :is(button,input,select,textarea):focus-visible{
+ outline:2px solid var(--v92-lime)!important;outline-offset:3px!important;
+}
+#modal-box :is(.course-detail40,.r119-shell) input,#modal-box :is(.course-detail40,.r119-shell) select,#modal-box :is(.course-detail40,.r119-shell) textarea{
+ background:oklch(.995 .003 145)!important;color:var(--v92-ink)!important;
+ border:1px solid var(--v92-line)!important;border-radius:9px!important;box-shadow:none!important;
+}
+#modal-box :is(.course-detail40,.r119-shell) input:focus,#modal-box :is(.course-detail40,.r119-shell) select:focus{
+ border-color:var(--v92-green)!important;box-shadow:0 0 0 3px oklch(.39 .085 163 / .10)!important;
+}
+@keyframes v92-modal-in{from{opacity:0;transform:translateY(14px) scale(.985)}to{opacity:1;transform:none}}
+
+/* Cabeçalhos gráficos alinhados ao console principal. */
+#modal-box .course-detail40-head,#modal-box .r119-head{
+ position:relative!important;isolation:isolate;display:flex!important;align-items:center!important;
+ min-height:126px!important;margin:0!important;padding:26px 30px!important;overflow:hidden;
+ border:0!important;border-bottom:1px solid oklch(.98 .01 120 / .10)!important;
+ background:
+  radial-gradient(circle at 88% 18%,oklch(.82 .18 116 / .17),transparent 24%),
+  linear-gradient(118deg,var(--v92-night),var(--v92-night-2))!important;
+ color:var(--v92-on-dark)!important;box-shadow:none!important;backdrop-filter:none!important;
+}
+#modal-box .course-detail40-head:before,#modal-box .r119-head:before{
+ content:"";position:absolute;inset:0;z-index:-1;width:auto!important;height:auto!important;
+ background-image:linear-gradient(oklch(.98 .01 120 / .035) 1px,transparent 1px),linear-gradient(90deg,oklch(.98 .01 120 / .035) 1px,transparent 1px)!important;
+ background-size:28px 28px!important;mask-image:linear-gradient(90deg,transparent 25%,#000);
+}
+#modal-box .course-detail40-head:after,#modal-box .r119-head:after{
+ content:"";position:absolute;z-index:-1;right:8%;top:-92px;width:250px;height:250px;
+ border:42px solid oklch(.82 .18 116 / .055);border-radius:50%;box-shadow:0 0 0 28px oklch(.82 .18 116 / .025);
+}
+#modal-box .course-detail40-head>*,#modal-box .r119-head>*{position:relative;z-index:1}
+#modal-box .course-detail40-identity{gap:18px!important;min-width:0;margin-right:auto}
+#modal-box .course-detail40-identity>div:last-child{border:0!important;padding:0!important;min-width:0}
+#modal-box .course-detail40-icon,#modal-box .r119-head h3>i{
+ display:grid!important;place-items:center;width:58px!important;height:58px!important;min-width:58px!important;flex-basis:58px!important;
+ border:1px solid oklch(.92 .19 116 / .65)!important;border-radius:16px!important;
+ background:linear-gradient(145deg,oklch(.88 .19 116),var(--v92-lime))!important;
+ color:var(--v92-night)!important;font-size:24px!important;margin:0!important;
+ box-shadow:0 10px 28px oklch(.82 .18 116 / .16)!important;
+}
+#modal-box .course-detail40-eyebrow,#modal-box .course-detail40-section-label{
+ margin:0 0 6px!important;color:var(--v92-lime)!important;font-family:'JetBrains Mono',monospace!important;
+ font-size:10px!important;font-weight:500!important;letter-spacing:.16em!important;text-transform:uppercase;
+}
+#modal-box .course-detail40-head h3,#modal-box .r119-head h3{
+ color:var(--v92-on-dark)!important;font-family:'Sora',sans-serif!important;font-size:28px!important;
+ font-weight:700!important;line-height:1.2!important;letter-spacing:-.035em!important;
+}
+#modal-box .course-detail40-head .text-xs{color:var(--v92-on-dark-muted)!important;font-size:12px!important;margin-top:7px!important}
+#modal-box .course-detail40-close{
+ width:40px!important;height:40px!important;flex:0 0 40px!important;margin-left:10px!important;
+ border:1px solid oklch(.98 .01 120 / .16)!important;border-radius:12px!important;
+ background:oklch(.98 .01 120 / .07)!important;color:var(--v92-on-dark)!important;
+}
+#modal-box .course-detail40-close:hover{background:oklch(.98 .01 120 / .14)!important;border-color:oklch(.98 .01 120 / .28)!important}
+.v92-course-status{display:inline-flex;align-items:center;gap:8px;flex:none;padding:9px 13px;border:1px solid oklch(.82 .18 116 / .24);border-radius:999px;background:oklch(.82 .18 116 / .10);color:var(--v92-lime);font-size:11px;font-weight:800;white-space:nowrap}
+.v92-course-status:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--v92-lime);box-shadow:0 0 0 4px oklch(.82 .18 116 / .10)}
+.v92-course-status.closed{color:var(--v92-on-dark-muted);border-color:oklch(.98 .01 120 / .14);background:oklch(.98 .01 120 / .06)}
+.v92-course-status.closed:before{background:var(--v92-on-dark-muted);box-shadow:none}
+#modal-box .nav44{
+ margin:0!important;padding:14px 30px 0!important;background:var(--v92-night)!important;
+ color:var(--v92-on-dark-muted)!important;border:0!important;
+}
+#modal-box .nav44 button{color:var(--v92-on-dark)!important;background:oklch(.98 .01 120 / .07)!important;border-color:oklch(.98 .01 120 / .14)!important;text-decoration:none!important}
+#modal-box .nav44+ .course-detail40-head{padding-top:14px!important;min-height:112px!important}
+
+/* Curso: informações com ícones e ações hierarquizadas. */
+#modal-box .course-detail40-meta{
+ display:grid!important;grid-template-columns:1.35fr .75fr 1fr!important;gap:14px!important;
+ margin:24px 30px 16px!important;padding:0!important;border:0!important;background:transparent!important;
+}
+#modal-box .course-detail40-meta>div{
+ position:relative;min-height:88px!important;padding:18px 20px 16px 76px!important;overflow:hidden;
+ border:1px solid var(--v92-line)!important;border-radius:14px!important;background:oklch(.995 .003 145)!important;
+ box-shadow:0 5px 16px oklch(.22 .028 165 / .035)!important;
+}
+#modal-box .course-detail40-meta>div:before{
+ position:absolute;left:18px;top:20px;display:grid;place-items:center;width:42px;height:42px;
+ border-radius:12px;background:var(--v92-lime-soft);color:var(--v92-green);
+ font-family:'Font Awesome 6 Free';font-weight:900;font-size:17px;
+}
+#modal-box .course-detail40-meta>div:nth-child(1):before{content:"\f073"}
+#modal-box .course-detail40-meta>div:nth-child(2):before{content:"\f186"}
+#modal-box .course-detail40-meta>div:nth-child(3):before{content:"\f007"}
+#modal-box .course-detail40-meta>div:after{content:"";position:absolute;left:0;bottom:0;width:100%;height:3px;background:linear-gradient(90deg,var(--v92-lime),transparent 70%);opacity:.75}
+#modal-box .course-detail40-meta p:first-child{
+ margin:0 0 5px!important;color:var(--v92-muted)!important;font-family:'JetBrains Mono',monospace!important;
+ font-size:9px!important;font-weight:500!important;letter-spacing:.1em!important;text-transform:uppercase!important;
+}
+#modal-box .course-detail40-meta p:last-child{margin:0!important;color:var(--v92-ink)!important;font-size:16px!important;font-weight:800!important;line-height:1.4}
+#modal-box .course-detail40-note{
+ margin:0 30px 18px!important;padding:12px 16px!important;border:1px solid var(--v92-line)!important;border-left:3px solid var(--v92-green)!important;
+ border-radius:10px!important;background:var(--v92-panel)!important;color:var(--v92-muted)!important;font-size:12px!important;
+}
+#modal-box .course-detail40-actions{
+ display:flex!important;align-items:center!important;flex-wrap:wrap!important;gap:9px!important;
+ margin:0 30px 22px!important;padding:0 0 20px!important;border-bottom:1px solid var(--v92-line)!important;
+}
+#modal-box .course-detail40-actions button{
+ min-height:40px!important;padding:9px 14px!important;border:1px solid var(--v92-line)!important;border-radius:10px!important;
+ background:oklch(.995 .003 145)!important;color:var(--v92-ink)!important;font-size:12px!important;font-weight:800!important;
+ box-shadow:none!important;transition:transform .16s,box-shadow .16s,border-color .16s,background-color .16s!important;
+}
+#modal-box .course-detail40-actions button:hover:not(:disabled){transform:translateY(-2px)!important;border-color:var(--v92-green)!important;box-shadow:0 7px 18px oklch(.22 .028 165 / .09)!important}
+#modal-box .course-detail40-actions button[onclick*="abrirInsercao"]{
+ background:var(--v92-green)!important;border-color:var(--v92-green)!important;color:var(--v92-on-dark)!important;
+ box-shadow:0 8px 20px oklch(.39 .085 163 / .17)!important;
+}
+#modal-box .course-detail40-actions button[onclick*="abrirInsercao"] *{color:var(--v92-on-dark)!important}
+#modal-box .course-detail40-actions button[onclick*="encerrarCurso"]{
+ background:var(--v92-red-soft)!important;border-color:oklch(.50 .18 27 / .28)!important;color:var(--v92-red)!important;
+}
+#modal-box .course-detail40-actions button[onclick*="encerrarCurso"] *{color:var(--v92-red)!important}
+#modal-box .course-detail40-actions .uc38{background:var(--v92-lime-soft)!important;color:var(--v92-green)!important;border-color:oklch(.39 .085 163 / .18)!important}
+#modal-box .course-detail40-actions .course-detail40-delete{width:40px!important;margin-left:auto!important;color:var(--v92-muted)!important}
+#modal-box .course-detail40-actions button:disabled{opacity:.45!important;background:var(--v92-panel)!important;color:var(--v92-muted)!important}
+
+/* Organização das aulas: bloco editorial, abas e tabelas mais nítidas. */
+#modal-box .au57{
+ margin:0 30px 26px!important;overflow:hidden;border:1px solid var(--v92-line)!important;border-radius:16px!important;
+ background:oklch(.995 .003 145)!important;box-shadow:0 10px 28px oklch(.22 .028 165 / .05)!important;
+}
+#modal-box .au57-top{
+ padding:18px 20px!important;border-bottom:1px solid var(--v92-line)!important;
+ background:linear-gradient(110deg,var(--v92-panel),oklch(.995 .003 145))!important;
+}
+#modal-box .au57-top h4{color:var(--v92-ink)!important;font-family:'Sora',sans-serif!important;font-size:17px!important;letter-spacing:-.025em!important}
+#modal-box .au57-top h4 i{margin-right:9px;color:var(--v92-green)}
+#modal-box .au57-top p{margin-top:5px!important;color:var(--v92-muted)!important;font-size:12px!important}
+#modal-box .au57-tabs{gap:9px!important;padding:14px 18px!important;background:oklch(.995 .003 145)!important;border-bottom:1px solid var(--v92-line)!important}
+#modal-box .au57-tab{
+ min-width:132px;padding:11px 15px!important;border:1px solid var(--v92-line)!important;border-radius:11px!important;
+ background:var(--v92-paper)!important;color:var(--v92-ink)!important;box-shadow:none!important;transition:border-color .16s,background-color .16s,transform .16s!important;
+}
+#modal-box .au57-tab:hover{transform:translateY(-1px);border-color:var(--v92-green)}
+#modal-box .au57-tab b{font-size:12px!important}#modal-box .au57-tab small{font-size:10px!important;color:var(--v92-muted)!important}
+#modal-box .au57-tab.on{background:var(--v92-night-2)!important;border-color:var(--v92-night-2)!important;color:var(--v92-on-dark)!important;box-shadow:0 7px 18px oklch(.22 .028 165 / .14)!important}
+#modal-box .au57-tab.on b:before{content:"";display:inline-block;width:6px;height:6px;margin-right:7px;border-radius:50%;background:var(--v92-lime)}
+#modal-box .au57-tab.on small{color:var(--v92-on-dark-muted)!important}
+#modal-box .au57-tab.add{border-style:dashed!important;color:var(--v92-green)!important;background:var(--v92-lime-soft)!important}
+#modal-box .au57-body{padding:16px 18px!important;background:var(--v92-panel)!important}
+#modal-box .au57-card{margin-bottom:14px!important;overflow:hidden;border:1px solid var(--v92-line)!important;border-radius:13px!important;background:var(--v92-paper)!important;box-shadow:0 4px 14px oklch(.22 .028 165 / .035)}
+#modal-box .au57-card-h{padding:13px 16px!important;background:var(--v92-paper)!important;border-bottom:1px solid var(--v92-line)!important}
+#modal-box .au57-num{width:38px!important;height:38px!important;border-radius:11px!important;background:var(--v92-lime-soft)!important;color:var(--v92-green)!important;font-family:'Sora',sans-serif;font-size:17px!important}
+#modal-box .au57-card-h .t b{color:var(--v92-ink)!important;font-size:14px!important}#modal-box .au57-card-h .t small{color:var(--v92-muted)!important;font-size:11px!important}
+#modal-box .au57-btn,#modal-box .r119-btn{
+ min-height:38px!important;padding:8px 13px!important;border:1px solid var(--v92-line)!important;border-radius:9px!important;
+ background:var(--v92-paper)!important;color:var(--v92-ink)!important;font-size:11px!important;font-weight:800!important;
+ box-shadow:none!important;transition:transform .15s,border-color .15s,box-shadow .15s,background-color .15s!important;
+}
+#modal-box .au57-btn:hover,#modal-box .r119-btn:hover{transform:translateY(-1px)!important;border-color:var(--v92-green)!important;background:var(--v92-lime-soft)!important;box-shadow:0 5px 14px oklch(.22 .028 165 / .07)!important}
+#modal-box .au57-btn.pri{background:var(--v92-green)!important;border-color:var(--v92-green)!important;color:var(--v92-on-dark)!important}
+#modal-box .au57-btn.pri *{color:var(--v92-on-dark)!important}
+#modal-box .au57-btn.ghost{color:var(--v92-red)!important;background:transparent!important}
+#modal-box .au57-card th{
+ height:38px!important;padding:9px 16px!important;border:0!important;background:var(--v92-night-2)!important;
+ color:var(--v92-on-dark)!important;font-family:'JetBrains Mono',monospace!important;font-size:9px!important;font-weight:500!important;
+ letter-spacing:.09em!important;text-transform:uppercase!important;
+}
+#modal-box .au57-card table td{padding:11px 16px!important;border-color:var(--v92-line)!important;color:var(--v92-ink)!important;font-size:12px!important;line-height:1.45}
+#modal-box .au57-card tbody tr:nth-child(even){background:oklch(.97 .009 150)!important}
+#modal-box .au57-card tbody tr:hover{background:var(--v92-lime-soft)!important}
+#modal-box .au57-empty{color:var(--v92-muted)!important;font-size:12px!important}
+#modal-box .au57-form{background:var(--v92-lime-soft)!important;border-color:var(--v92-line)!important}
+#modal-box .course-detail40-section-head,#modal-box .cv-monitor>.course-detail40-section-head{margin:20px 30px 10px!important}
+#modal-box .course-detail40-section-head h4{font-family:'Sora',sans-serif!important;font-size:15px!important}
+#modal-box .course-detail40-table{margin:0 30px 20px!important;border:1px solid var(--v92-line)!important;border-radius:12px!important}
+#modal-box .course-detail40-table th{background:var(--v92-night-2)!important;color:var(--v92-on-dark)!important;font-family:'JetBrains Mono',monospace!important;font-size:9px!important;letter-spacing:.08em!important;text-transform:uppercase!important}
+#modal-box .course-detail40-table td{border-color:var(--v92-line)!important}
+
+/* Recebimento: indicadores visuais, progresso e seleção bem destacada. */
+#modal-box .r119-shell{height:100%;min-height:0;background:var(--v92-paper)!important}
+#modal-box .r119-head{flex:none;flex-wrap:nowrap!important;gap:18px!important}
+#modal-box .r119-head>div{min-width:0}
+#modal-box .r119-head h3{display:flex!important;align-items:center!important;gap:16px!important;font-size:24px!important}
+#modal-box .r119-head p{max-width:900px;margin:8px 0 0 74px!important;color:var(--v92-on-dark-muted)!important;font-size:12px!important;line-height:1.55}
+#modal-box .r119-head>.r119-badge{
+ flex:none;padding:9px 14px!important;border:1px solid oklch(.82 .18 116 / .22)!important;border-radius:999px!important;
+ background:oklch(.82 .18 116 / .10)!important;color:var(--v92-lime)!important;font-size:10px!important;letter-spacing:.04em;text-transform:uppercase;
+}
+#modal-box .r119-stats{
+ flex:none;display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:14px!important;
+ margin:0!important;padding:20px 30px 12px!important;background:var(--v92-paper)!important;
+}
+#modal-box .r119-stat{
+ position:relative;display:grid!important;grid-template-columns:46px minmax(0,1fr)!important;grid-template-rows:auto auto;column-gap:14px!important;
+ min-height:82px!important;padding:15px 18px!important;overflow:hidden;border:1px solid var(--v92-line)!important;border-radius:14px!important;
+ background:oklch(.995 .003 145)!important;color:var(--v92-ink)!important;line-height:1.2!important;box-shadow:0 5px 16px oklch(.22 .028 165 / .035)!important;
+}
+#modal-box .r119-stat:first-child{background:linear-gradient(130deg,var(--v92-night-2),var(--v92-green-deep))!important;border-color:var(--v92-night-2)!important;color:var(--v92-on-dark)!important}
+#modal-box .r119-stat.ok{background:var(--v92-lime-soft)!important;color:var(--v92-green)!important;border-color:oklch(.39 .085 163 / .16)!important}
+#modal-box .r119-stat.pend{background:var(--v92-amber-soft)!important;color:var(--v92-amber)!important;border-color:oklch(.52 .11 70 / .16)!important}
+.v92-stat-icon{grid-row:1/3;display:grid;place-items:center;width:46px;height:46px;border-radius:13px;background:var(--v92-panel);color:var(--v92-green);font-size:18px}
+.r119-stat:first-child .v92-stat-icon{background:oklch(.98 .01 120 / .09);color:var(--v92-lime)}
+.r119-stat.ok .v92-stat-icon{background:oklch(.39 .085 163 / .10)}
+.r119-stat.pend .v92-stat-icon{background:oklch(.52 .11 70 / .10);color:var(--v92-amber)}
+.v92-stat-label{align-self:end;font-family:'JetBrains Mono',monospace;font-size:9px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;opacity:.78}
+.v92-stat-value{align-self:start;margin-top:3px;font-family:'Sora',sans-serif;font-size:24px;font-weight:700;letter-spacing:-.035em;font-variant-numeric:tabular-nums}
+#modal-box .r119-stat.due{display:flex!important;grid-column:1/-1;min-height:40px!important;padding:10px 16px!important;font-size:11px!important}
+.v92-progress{flex:none;margin:0 30px 16px;padding:0 2px}
+.v92-progress-label{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:7px;color:var(--v92-muted);font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.06em;text-transform:uppercase}
+.v92-progress-label b{color:var(--v92-green);font-weight:500}
+.v92-progress-track{height:7px;overflow:hidden;border-radius:99px;background:var(--v92-amber-soft);box-shadow:inset 0 0 0 1px oklch(.52 .11 70 / .08)}
+.v92-progress-fill{height:100%;min-width:0;border-radius:inherit;background:linear-gradient(90deg,var(--v92-green),var(--v92-lime));transition:width .35s ease}
+#modal-box .r119-setup{
+ flex:none;display:grid!important;grid-template-columns:minmax(190px,.65fr) minmax(0,1.65fr)!important;gap:8px 20px!important;
+ margin:0 30px 16px!important;padding:15px 18px!important;border:1px solid var(--v92-line)!important;border-radius:13px!important;
+ background:var(--v92-panel)!important;box-shadow:inset 3px 0 var(--v92-green);
+}
+#modal-box .r119-setup label,#modal-box .r119-field label{
+ margin-bottom:5px!important;color:var(--v92-muted)!important;font-family:'JetBrains Mono',monospace!important;
+ font-size:9px!important;font-weight:500!important;letter-spacing:.07em!important;text-transform:uppercase!important;
+}
+#modal-box .r119-setup input,#modal-box .r119-setup select{height:40px!important;font-size:12px!important}
+#modal-box .r119-destination-note{color:var(--v92-muted)!important;font-size:11px!important;line-height:1.45}
+#modal-box .r119-toolbar{
+ flex:none;margin:0!important;padding:12px 30px!important;gap:8px!important;border-top:1px solid var(--v92-line)!important;border-bottom:1px solid var(--v92-line)!important;
+ background:oklch(.995 .003 145)!important;
+}
+#modal-box .r119-toolbar strong{margin-right:auto;color:var(--v92-ink)!important;font-family:'Sora',sans-serif!important;font-size:13px!important}
+#modal-box .r119-btn.small{min-height:32px!important;padding:6px 11px!important;font-size:10px!important}
+#modal-box .r119-list{
+ flex:1;min-height:80px;display:grid!important;grid-template-columns:minmax(0,1fr)!important;align-content:start;gap:12px!important;
+ padding:16px 30px!important;overflow:auto;background:var(--v92-panel)!important;scrollbar-gutter:stable;overscroll-behavior:contain;
+}
+#modal-box .r119-item{
+ display:grid!important;grid-template-columns:minmax(230px,.72fr) minmax(0,1.8fr)!important;align-items:center;gap:10px 18px!important;
+ padding:16px 18px!important;border:1px solid var(--v92-line)!important;border-radius:14px!important;
+ background:var(--v92-paper)!important;box-shadow:0 4px 14px oklch(.22 .028 165 / .035)!important;transition:border-color .16s,box-shadow .16s!important;
+}
+#modal-box .r119-item:has(.r119-check:checked){border-color:oklch(.39 .085 163 / .48)!important;box-shadow:inset 3px 0 var(--v92-lime),0 6px 18px oklch(.22 .028 165 / .05)!important}
+#modal-box .r119-item.is-pending{background:var(--v92-amber-soft)!important;border-color:oklch(.52 .11 70 / .25)!important}
+#modal-box .r119-item.is-due{border-color:oklch(.50 .18 27 / .35)!important;box-shadow:inset 3px 0 var(--v92-red)!important}
+#modal-box .r119-item.is-done{opacity:.82}
+#modal-box .r119-item-head{grid-column:1!important;align-items:flex-start!important;flex-wrap:wrap!important;gap:7px!important}
+#modal-box .r119-item-head>.r119-badge{margin-left:32px!important}
+#modal-box .r119-select{align-items:flex-start!important;gap:11px!important;min-width:0}
+#modal-box .r119-check{width:19px!important;height:19px!important;min-height:19px!important;margin-top:2px!important;accent-color:var(--v92-green)!important}
+#modal-box .r119-name{color:var(--v92-ink)!important;font-size:14px!important;font-weight:800!important;line-height:1.4}
+#modal-box .r119-meta{margin-top:4px!important;color:var(--v92-muted)!important;font-size:10px!important;line-height:1.5}
+#modal-box .r119-badge{padding:4px 8px!important;border-radius:999px!important;font-size:9px!important;font-weight:800!important;letter-spacing:.03em;text-transform:uppercase}
+#modal-box .r119-badge.ok{background:var(--v92-lime-soft)!important;color:var(--v92-green)!important}
+#modal-box .r119-badge.pend{background:var(--v92-amber-soft)!important;color:var(--v92-amber)!important}
+#modal-box .r119-badge.no{background:var(--v92-red-soft)!important;color:var(--v92-red)!important}
+#modal-box .r119-fields{grid-column:2!important;display:grid!important;grid-template-columns:.58fr .95fr 1fr 1fr 1fr!important;gap:9px!important;margin:0!important}
+#modal-box .r119-field{min-width:0;padding:0!important;border:0!important}
+#modal-box .r119-field input,#modal-box .r119-field select{width:100%;height:38px!important;min-height:38px!important;padding:7px 9px!important;font-size:11px!important}
+#modal-box .r119-pending-help{grid-column:1/-1!important;margin:0 0 0 30px!important;color:var(--v92-muted)!important;font-size:10px!important;line-height:1.5}
+#modal-box .r119-pending-help:before{content:"\f05a";margin-right:6px;color:var(--v92-green);font-family:'Font Awesome 6 Free';font-weight:900}
+#modal-box .r119-item-actions{grid-column:1/-1!important;justify-content:flex-end;margin:0!important}
+#modal-box .r119-btn.warn{border:1px solid oklch(.50 .18 27 / .24)!important;background:var(--v92-red-soft)!important;color:var(--v92-red)!important}
+#modal-box .r119-btn.warn *{color:var(--v92-red)!important}
+#modal-box .r119-btn.primary{background:var(--v92-green)!important;border-color:var(--v92-green)!important;color:var(--v92-on-dark)!important;box-shadow:0 7px 18px oklch(.39 .085 163 / .16)!important}
+#modal-box .r119-btn.primary *{color:var(--v92-on-dark)!important}
+#modal-box .r119-btn.primary:hover{background:var(--v92-green-deep)!important;border-color:var(--v92-green-deep)!important}
+#modal-box .r119-footer{
+ flex:none;position:static!important;margin:0!important;padding:15px 30px!important;gap:16px!important;
+ border-top:1px solid var(--v92-line)!important;background:oklch(.995 .003 145)!important;
+ box-shadow:0 -8px 22px oklch(.22 .028 165 / .045)!important;
+}
+#modal-box .r119-summary{color:var(--v92-muted)!important;font-size:11px!important;line-height:1.55}
+#modal-box .r119-summary b{color:var(--v92-ink)!important}
+#modal-box .r119-footer .primary{min-height:42px!important;padding:10px 18px!important;font-size:11px!important}
+#modal-box .r119-history{flex:none;max-height:150px;margin:10px 30px!important}
+#modal-box .r119-opinion,#modal-box .r119-history-detail{border:1px solid var(--v92-line)!important;border-radius:12px!important;background:var(--v92-panel)!important}
+
+@media(max-width:1100px){
+ #modal-box .r119-item{grid-template-columns:minmax(0,1fr)!important}
+ #modal-box .r119-fields{grid-template-columns:repeat(3,minmax(0,1fr))!important;margin-top:6px!important}
+ #modal-box .r119-pending-help{margin-left:0!important}
+ #modal-box .r119-head p{max-width:700px}
+}
+@media(max-width:700px){
+ #modal-wrap:has(.course-detail40),#modal-wrap:has(.r119-shell){padding:8px!important}
+ #modal-box:has(.course-detail40),#modal-box:has(.r119-shell){width:calc(100vw - 16px)!important;max-width:calc(100vw - 16px)!important;max-height:calc(100dvh - 16px)!important;border-radius:18px!important}
+ #modal-box:has(.r119-shell){height:calc(100dvh - 16px)!important}
+ #modal-box .course-detail40-head,#modal-box .r119-head{min-height:118px!important;padding:20px 18px!important;align-items:flex-start!important}
+ #modal-box .course-detail40-icon,#modal-box .r119-head h3>i{width:44px!important;height:44px!important;min-width:44px!important;flex-basis:44px!important;border-radius:13px!important;font-size:19px!important}
+ #modal-box .course-detail40-head h3{font-size:22px!important}#modal-box .r119-head h3{font-size:18px!important;gap:11px!important}
+ #modal-box .r119-head{flex-wrap:wrap!important;gap:10px!important}
+ #modal-box .r119-head p{margin:8px 0 0!important;font-size:11px!important}
+ #modal-box .r119-head>.r119-badge{margin-left:55px!important}
+ .v92-course-status{position:absolute;left:18px;bottom:12px;padding:6px 9px;font-size:9px}
+ #modal-box .course-detail40-head{padding-bottom:44px!important}
+ #modal-box .course-detail40-close{width:36px!important;height:36px!important;flex-basis:36px!important}
+ #modal-box .nav44{padding:12px 18px 0!important}
+ #modal-box .course-detail40-meta{grid-template-columns:1fr 1fr!important;gap:9px!important;margin:16px 16px 12px!important}
+ #modal-box .course-detail40-meta>div{min-height:82px!important;padding:14px 12px 12px 54px!important}
+ #modal-box .course-detail40-meta>div:first-child{grid-column:1/-1}
+ #modal-box .course-detail40-meta>div:before{left:12px;top:17px;width:32px;height:32px;border-radius:9px;font-size:13px}
+ #modal-box .course-detail40-meta p:last-child{font-size:13px!important}
+ #modal-box .course-detail40-note{margin:0 16px 14px!important}
+ #modal-box .course-detail40-actions{display:grid!important;grid-template-columns:1fr 1fr!important;margin:0 16px 16px!important;gap:8px!important;padding-bottom:16px!important}
+ #modal-box .course-detail40-actions button{width:100%!important;min-height:40px!important;padding:8px 10px!important;font-size:10px!important}
+ #modal-box .course-detail40-actions .course-detail40-delete{width:40px!important;justify-self:end}
+ #modal-box .au57{margin:0 16px 18px!important;border-radius:14px!important}
+ #modal-box .au57-top{padding:15px!important}#modal-box .au57-top h4{font-size:15px!important}
+ #modal-box .au57-tabs{padding:12px!important}#modal-box .au57-tab{min-width:126px!important}
+ #modal-box .au57-body{padding:11px!important}#modal-box .au57-card-h{align-items:flex-start!important}
+ #modal-box .au57-card{overflow-x:auto!important}#modal-box .au57-card table{min-width:540px}
+ #modal-box .course-detail40-section-head,#modal-box .cv-monitor>.course-detail40-section-head{margin:16px 16px 9px!important}
+ #modal-box .course-detail40-table{margin:0 16px 16px!important}
+ #modal-box .r119-stats{gap:8px!important;padding:14px 14px 10px!important}
+ #modal-box .r119-stat{grid-template-columns:1fr!important;grid-template-rows:auto auto auto;gap:2px!important;min-height:84px!important;padding:11px!important}
+ .v92-stat-icon{grid-row:auto;width:28px;height:28px;border-radius:8px;font-size:12px;margin-bottom:3px}
+ .v92-stat-label{font-size:8px;letter-spacing:.04em}.v92-stat-value{font-size:19px}
+ .v92-progress{margin:0 16px 12px}
+ #modal-box .r119-setup{grid-template-columns:minmax(0,1fr)!important;margin:0 14px 12px!important;padding:13px!important;gap:7px!important}
+ #modal-box .r119-toolbar{padding:11px 14px!important;flex-wrap:wrap!important}
+ #modal-box .r119-list{padding:12px 14px!important;gap:10px!important}
+ #modal-box .r119-item{padding:14px!important;gap:10px!important}
+ #modal-box .r119-fields{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:9px!important}
+ #modal-box .r119-field:last-child{grid-column:1/-1}
+ #modal-box .r119-item-head>.r119-badge{margin-left:30px!important}
+ #modal-box .r119-pending-help{font-size:9px!important}
+ #modal-box .r119-item-actions .r119-btn{width:100%!important}
+ #modal-box .r119-footer{padding:12px 14px!important;gap:9px!important;flex-wrap:wrap!important}
+ #modal-box .r119-footer>div:last-child{width:100%;display:flex!important;flex-wrap:nowrap!important}
+ #modal-box .r119-footer .primary{flex:1;white-space:normal!important;line-height:1.4;font-size:10px!important}
+ #modal-box .r119-history,#modal-box .r119-opinion,#modal-box .r119-history-detail{margin:10px 14px!important}
+}
+/* Refinos de cascata e leitura móvel. */
+#modal-box .course-detail40-head:before,#modal-box .r119-head:before{background-color:transparent!important}
+#modal-box .course-detail40-head h3{overflow-wrap:normal!important;word-break:normal!important}
+#modal-box .v92-stat-copy{display:flex;min-width:0;flex-direction:column;justify-content:center}
+#modal-box .v92-stat-label,#modal-box .v92-stat-value{align-self:flex-start}
+#modal-box .course-detail40-actions .uc38 *{color:var(--v92-green)!important}
+@media(max-width:1100px){#modal-box .r119-fields{grid-column:1/-1!important}}
+@media(max-width:700px){
+ #modal-box .course-detail40-identity{flex:1 1 0!important}
+ #modal-box .course-detail40-head>.v92-course-status{position:absolute;left:18px;right:auto;bottom:12px}
+}
+@media(prefers-reduced-motion:reduce){
+ #modal-box:has(.course-detail40),#modal-box:has(.r119-shell){animation:none!important}
+ #modal-box :is(.course-detail40,.r119-shell) *{scroll-behavior:auto!important;transition:none!important}
+}
+</style>
+<script id="cozinha-v92-decoracao-visual">
+(function(){
+ 'use strict';
+ const box=document.getElementById('modal-box');if(!box)return;
+ function numero(texto){const n=Number(String(texto||'').trim().replace(/\./g,'').replace(',','.'));return Number.isFinite(n)?n:0}
+ function criar(tag,classe,texto){const el=document.createElement(tag);el.className=classe;if(texto!==undefined)el.textContent=texto;return el}
+ function decorarRecebimento(root){
+  const stats=[...root.querySelectorAll('.r119-stats>.r119-stat')].filter(el=>!el.classList.contains('due')).slice(0,3);
+  const icones=['fa-box-open','fa-circle-check','fa-clock'];
+  stats.forEach((el,index)=>{
+   if(el.dataset.v92Kpi)return;
+   const texto=el.textContent.trim(),corte=texto.indexOf(':');
+   if(corte<0)return;
+   const rotulo=texto.slice(0,corte).trim(),valor=texto.slice(corte+1).trim();
+   el.dataset.v92Kpi='true';el.dataset.v92Valor=valor;
+   const icone=criar('span','v92-stat-icon');icone.setAttribute('aria-hidden','true');
+   const i=criar('i','fa-solid '+icones[index]);icone.appendChild(i);
+   const conteudo=criar('span','v92-stat-copy');
+   conteudo.appendChild(criar('span','v92-stat-label',rotulo));
+   conteudo.appendChild(criar('strong','v92-stat-value',valor));
+   el.replaceChildren(icone,conteudo);
+  });
+  if(stats.length>=2&&!root.querySelector(':scope>.v92-progress')){
+   const total=numero(stats[0].dataset.v92Valor),recebido=numero(stats[1].dataset.v92Valor);
+   const pct=total>0?Math.max(0,Math.min(100,recebido/total*100)):0;
+   const barra=criar('div','v92-progress');
+   const legenda=criar('div','v92-progress-label');
+   legenda.appendChild(criar('span','', 'Progresso do recebimento'));
+   legenda.appendChild(criar('b','',Math.round(pct)+'% recebido'));
+   const trilha=criar('div','v92-progress-track');
+   trilha.setAttribute('role','progressbar');trilha.setAttribute('aria-label','Progresso do recebimento');
+   trilha.setAttribute('aria-valuemin','0');trilha.setAttribute('aria-valuemax','100');trilha.setAttribute('aria-valuenow',String(Math.round(pct)));
+   const preenchimento=criar('div','v92-progress-fill');preenchimento.style.width=pct+'%';trilha.appendChild(preenchimento);
+   barra.appendChild(legenda);barra.appendChild(trilha);
+   const bloco=root.querySelector('.r119-stats');if(bloco)bloco.insertAdjacentElement('afterend',barra);
+  }
+ }
+ function decorarCurso(root){
+  const head=root.querySelector('.course-detail40-head');if(!head||head.querySelector('.v92-course-status'))return;
+  const fechado=/Encerrado/i.test((root.querySelector('.course-detail40-identity .text-xs')||{}).textContent||'');
+  const status=criar('span','v92-course-status'+(fechado?' closed':''),fechado?'Curso encerrado':'Em andamento');
+  const fechar=head.querySelector('.course-detail40-close');head.insertBefore(status,fechar||null);
+ }
+ function executar(){
+  const curso=box.querySelector('.course-detail40');if(curso)decorarCurso(curso);
+  const recebimento=box.querySelector('.r119-shell');if(recebimento)decorarRecebimento(recebimento);
+ }
+ new MutationObserver(executar).observe(box,{childList:true,subtree:true});executar();
+})();
+</script>
+<!-- MoDesk v93: conferência de chegada compacta, item a item -->
+<style id="cozinha-v93-conferencia">
+#modal-wrap:has(.v93-shell){padding:16px!important;background:rgba(15,23,42,.48)!important;backdrop-filter:blur(5px)}
+#modal-box:has(.v93-shell){width:calc(100vw - 32px)!important;max-width:1180px!important;max-height:calc(100dvh - 32px)!important;padding:0!important;border:1px solid #dbe3ec!important;border-radius:16px!important;background:#f8fafc!important;color:#172033!important;box-shadow:0 26px 90px rgba(15,23,42,.28)!important;overflow:hidden!important;font-family:'Manrope',system-ui,sans-serif!important}
+.v93-shell{--v93-ink:#172033;--v93-muted:#667085;--v93-line:#dbe3ec;--v93-soft:#f1f5f9;--v93-green:#16a34a;--v93-green-dark:#12833c;--v93-red:#dc2626;--v93-amber:#b45309;display:flex;flex-direction:column;height:min(850px,calc(100dvh - 32px));max-height:calc(100dvh - 32px);color:var(--v93-ink);font-family:'Manrope',system-ui,sans-serif;font-size:13px;letter-spacing:0}
+.v93-shell *{box-sizing:border-box;letter-spacing:0}
+.v93-head{flex:none;padding:18px 20px 0;background:#fff;border-bottom:1px solid var(--v93-line)}
+.v93-titleline{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.v93-title{display:flex;align-items:center;gap:9px;margin:0;color:var(--v93-ink)!important;font-family:'Manrope',system-ui,sans-serif!important;font-size:20px!important;font-weight:800!important;line-height:1.3}
+.v93-title i{display:grid;place-items:center;width:27px;height:27px;border-radius:8px;background:#e9f8ee;color:var(--v93-green)!important;font-size:15px}
+.v93-req-status{flex:none;padding:5px 9px;border-radius:7px;background:#fff3df;color:#9a5b06!important;font-size:10px;font-weight:800;text-transform:uppercase}
+.v93-req-status.closed{background:#e9f8ee;color:#12833c!important}
+.v93-req-status.cancelled{background:#fee2e2;color:#b91c1c!important}
+.v93-summary{display:flex;gap:7px;flex-wrap:wrap;margin:11px 0 12px}
+.v93-pill{display:inline-flex;align-items:center;gap:6px;padding:5px 10px;border-radius:999px;font-size:11px;font-weight:700;line-height:1.2}
+.v93-pill.ok{background:#e9f8ee;color:#12833c}.v93-pill.pending{background:#fff3df;color:#a16207}.v93-pill.no{background:#fee2e2;color:#c92a2a}.v93-pill.wait{background:#eef2f6;color:#526173}
+.v93-datebar{display:flex;align-items:end;gap:10px;flex-wrap:wrap;padding:12px;margin:0 -20px;background:var(--v93-soft);border-top:1px solid #e6ecf2}
+.v93-datebar>div{min-width:0}.v93-datebar .arrival{width:210px}.v93-datebar .destination{flex:1;min-width:230px;max-width:420px}
+.v93-datebar label,.v93-field label,.v93-panel label{display:block;margin:0 0 5px;color:var(--v93-muted)!important;font-family:'Manrope',system-ui,sans-serif!important;font-size:9px!important;font-weight:800!important;text-transform:uppercase;line-height:1.2}
+.v93-shell input,.v93-shell select,.v93-shell textarea{width:100%;height:36px;min-height:36px!important;padding:7px 10px!important;border:1px solid var(--v93-line)!important;border-radius:9px!important;background:#fff!important;color:var(--v93-ink)!important;box-shadow:none!important;font-family:'Manrope',system-ui,sans-serif!important;font-size:12px!important;line-height:1.2;color-scheme:light}
+.v93-shell input:focus,.v93-shell select:focus,.v93-shell textarea:focus{border-color:#74ae88!important;outline:0!important;box-shadow:0 0 0 3px rgba(22,163,74,.12)!important}
+.v93-shell input:disabled{background:#f1f5f9!important;color:#94a3b8!important;cursor:not-allowed}
+.v93-datebar>.v93-btn{margin-left:auto}
+.v93-btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:36px;padding:8px 12px;border:1px solid var(--v93-line)!important;border-radius:9px!important;background:#eef2f6!important;color:var(--v93-ink)!important;box-shadow:none!important;font-family:'Manrope',system-ui,sans-serif!important;font-size:11px!important;font-weight:800!important;line-height:1.2;white-space:nowrap;cursor:pointer}
+.v93-btn:hover{transform:translateY(-1px)!important;box-shadow:0 4px 10px rgba(15,23,42,.08)!important}
+.v93-btn:focus-visible{outline:3px solid rgba(22,163,74,.28)!important;outline-offset:2px}
+.v93-btn.ok{background:var(--v93-green)!important;border-color:var(--v93-green)!important;color:#fff!important}.v93-btn.ok:hover{background:var(--v93-green-dark)!important}.v93-btn.ok *{color:#fff!important;background:transparent!important}
+.v93-btn.no{background:var(--v93-red)!important;border-color:var(--v93-red)!important;color:#fff!important}.v93-btn.no:hover{background:#b91c1c!important}.v93-btn.no *{color:#fff!important;background:transparent!important}
+.v93-btn.light{background:#fff!important}.v93-btn.small{min-height:31px;padding:6px 10px;font-size:10px!important}
+.v93-list{flex:1;min-height:0;overflow:auto;display:grid;align-content:start;gap:9px;padding:12px 14px;background:#f8fafc;scrollbar-gutter:stable}
+.v93-item{min-width:0;padding:11px 12px;border:1px solid var(--v93-line);border-radius:11px;background:#fff;color:var(--v93-ink);transition:border-color .18s,box-shadow .18s}
+.v93-item:focus-within{border-color:#a7c9b2;box-shadow:0 4px 15px rgba(15,23,42,.05)}
+.v93-item.confirmed{border-color:#bfe4cb;background:#fbfffc}.v93-item.pending{border-color:#ead7ae;background:#fffdf8}.v93-item.cancelled{border-color:#f0c5c5;background:#fffbfb}
+.v93-item-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;min-width:0}
+.v93-name{min-width:0;margin:0;color:var(--v93-ink)!important;font-size:13px!important;font-weight:800!important;line-height:1.35;overflow-wrap:anywhere}
+.v93-meta{display:block;margin-top:3px;color:var(--v93-muted)!important;font-size:10px;font-weight:500;line-height:1.45}.v93-meta b{color:#344054!important}
+.v93-badge{flex:none;padding:3px 7px;border-radius:6px;background:#eef2f6;color:#475467!important;font-size:9px;font-weight:800;text-transform:uppercase;white-space:nowrap}
+.v93-badge.ok{background:#e9f8ee;color:#12833c!important}.v93-badge.pending{background:#fff3df;color:#a16207!important}.v93-badge.no{background:#fee2e2;color:#c92a2a!important}
+.v93-fields{display:grid;grid-template-columns:82px minmax(135px,1.15fr) minmax(140px,1fr) minmax(130px,1fr) auto;gap:7px;align-items:end;margin-top:9px}
+.v93-field{min-width:0}.v93-actions{display:flex;gap:6px;align-items:center}.v93-actions .v93-btn{flex:none}
+.v93-note{margin:7px 0 0;color:var(--v93-muted)!important;font-size:10px;line-height:1.45}.v93-note.strong{color:#9a5b06!important}.v93-note.danger{color:#b91c1c!important}
+.v93-panel{margin-top:9px;padding:11px;border:1px solid var(--v93-line);border-radius:9px;background:#f8fafc}
+.v93-panel[hidden]{display:none!important}.v93-panel-grid{display:grid;grid-template-columns:190px minmax(180px,1fr) auto;gap:8px;align-items:end}.v93-panel.cancel .v93-panel-grid{grid-template-columns:250px minmax(180px,1fr) auto}
+.v93-panel-actions{display:flex;gap:6px}.v93-panel .v93-note{margin-bottom:8px}
+.v93-empty{padding:35px;text-align:center;color:var(--v93-muted)}
+.v93-history{flex:none;max-height:180px;overflow:auto;margin:0 14px 10px;padding:10px 12px;border:1px solid var(--v93-line);border-radius:10px;background:#fff}
+.v93-history summary{cursor:pointer;color:var(--v93-ink);font-size:11px;font-weight:800}.v93-history-detail{margin-top:10px;padding-top:10px;border-top:1px solid var(--v93-line)}
+.v93-history-detail h4{margin:0 0 4px;font-size:12px}.v93-history-detail p{margin:3px 0;color:var(--v93-muted);font-size:10px;line-height:1.5}
+.v93-table{width:100%;margin-top:8px;border-collapse:collapse;font-size:10px}.v93-table th,.v93-table td{padding:6px;border-bottom:1px solid #e8edf2;text-align:left;vertical-align:top}.v93-table th{color:var(--v93-muted);font-size:8px;text-transform:uppercase}
+.v93-opinion{margin:12px 14px 0;padding:13px;border:1px solid #bfe4cb;border-radius:10px;background:#f1fbf4}.v93-opinion h4{margin:0 0 5px;color:#12833c;font-size:13px}.v93-opinion p{margin:0;color:#344054;font-size:12px;line-height:1.55}
+.v93-footer{flex:none;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 14px;border-top:1px solid var(--v93-line);background:#fff}
+.v93-footer-note{color:var(--v93-muted);font-size:10px;line-height:1.45}.v93-footer-actions{display:flex;gap:7px;flex-wrap:wrap;justify-content:flex-end}
+.v93-toast{position:absolute;left:50%;bottom:68px;z-index:5;transform:translateX(-50%);max-width:calc(100% - 28px);padding:10px 14px;border-radius:9px;background:#172033;color:#fff;box-shadow:0 10px 30px rgba(15,23,42,.25);font-size:11px;font-weight:700;text-align:center;animation:v93-toast-in .2s ease-out}
+@keyframes v93-toast-in{from{opacity:0;transform:translate(-50%,8px)}to{opacity:1;transform:translate(-50%,0)}}
+@media(max-width:1000px){.v93-fields{grid-template-columns:82px 1fr 1fr 1fr}.v93-actions{grid-column:1/-1;justify-content:flex-end}.v93-panel-grid,.v93-panel.cancel .v93-panel-grid{grid-template-columns:180px 1fr}.v93-panel-actions{grid-column:1/-1;justify-content:flex-end}}
+@media(max-width:700px){#modal-wrap:has(.v93-shell){padding:8px!important}#modal-box:has(.v93-shell){width:calc(100vw - 16px)!important;max-height:calc(100dvh - 16px)!important;border-radius:13px!important}.v93-shell{height:calc(100dvh - 16px);max-height:calc(100dvh - 16px)}.v93-head{padding:14px 14px 0}.v93-title{font-size:16px!important}.v93-titleline{gap:8px}.v93-summary{gap:5px}.v93-pill{font-size:10px;padding:5px 8px}.v93-datebar{margin:0 -14px;padding:10px 14px;align-items:end}.v93-datebar .arrival{width:160px}.v93-datebar .destination{min-width:190px}.v93-datebar>.v93-btn{margin-left:0;width:100%}.v93-list{padding:10px}.v93-fields{grid-template-columns:1fr 1fr}.v93-actions{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr 1fr}.v93-actions .v93-btn{white-space:normal;padding:7px 6px}.v93-panel-grid,.v93-panel.cancel .v93-panel-grid{grid-template-columns:1fr}.v93-panel-actions{grid-column:auto}.v93-footer{align-items:flex-start;flex-direction:column}.v93-footer-actions{width:100%}.v93-footer-actions .v93-btn{flex:1;white-space:normal}.v93-history{margin:0 10px 8px}.v93-opinion{margin:10px 10px 0}}
+@media(max-width:430px){.v93-titleline{align-items:flex-start}.v93-req-status{margin-left:36px}.v93-datebar .arrival,.v93-datebar .destination{width:100%;max-width:none}.v93-fields{grid-template-columns:1fr}.v93-actions{grid-template-columns:1fr}.v93-item-head{gap:7px}.v93-badge{font-size:8px}.v93-panel-actions{flex-direction:column}.v93-panel-actions .v93-btn{width:100%}.v93-table{min-width:580px}.v93-history-detail{overflow:auto}}
+@media(prefers-reduced-motion:reduce){.v93-shell *{animation:none!important;transition:none!important}.v93-btn:hover{transform:none!important}}
+</style>
+<!-- MoDesk v94: conferência compacta integrada à identidade visual do site -->
+<style id="cozinha-v94-conferencia-compacta">
+#modal-wrap:has(.v93-shell){padding:12px!important;background:rgba(5,40,31,.58)!important;backdrop-filter:blur(4px)}
+#modal-box:has(.v93-shell){width:calc(100vw - 24px)!important;max-width:1240px!important;max-height:calc(100dvh - 24px)!important;border:1px solid #cfdad2!important;border-radius:12px!important;background:#f4f7f3!important;color:#18342c!important;box-shadow:0 22px 70px rgba(5,40,31,.30)!important;font-family:'Manrope',system-ui,sans-serif!important}
+.v93-shell{--v93-ink:#18342c;--v93-muted:#68756f;--v93-line:#dce3dd;--v93-soft:#f3f6f2;--v93-green:#074c3c;--v93-green-dark:#05382d;--v93-lime:#d7f36b;--v93-red:#b42318;--v93-amber:#8a5a09;position:relative;height:auto;max-height:calc(100dvh - 24px);color:var(--v93-ink);font-size:12px}
+.v93-head{padding:11px 16px 0;background:radial-gradient(circle at 88% -80%,rgba(215,243,107,.16),transparent 48%),linear-gradient(115deg,#05382d,#074c3c);border-bottom:0}
+.v93-titleline{min-height:32px;gap:10px;flex-wrap:nowrap}
+.v93-title{gap:8px;color:#fffefa!important;font-family:'Sora',system-ui,sans-serif!important;font-size:17px!important;font-weight:700!important;line-height:1.25}
+.v93-title i{width:28px;height:28px;flex:none;border-radius:8px;background:var(--v93-lime);color:var(--v93-green-dark)!important;font-size:13px}
+.v93-req-status{padding:4px 9px;border:1px solid rgba(215,243,107,.38);border-radius:999px;background:rgba(215,243,107,.09);color:var(--v93-lime)!important;font-family:'Sora',system-ui,sans-serif!important;font-size:9px;line-height:1.2;white-space:nowrap}
+.v93-req-status.closed{background:var(--v93-lime);color:var(--v93-green-dark)!important;border-color:var(--v93-lime)}
+.v93-req-status.cancelled{background:#fee4e2;color:#912018!important;border-color:#fda29b}
+.v93-summary{gap:5px;margin:7px 0 9px;flex-wrap:wrap}
+.v93-pill{gap:4px;padding:3px 8px;border:1px solid rgba(255,255,255,.10);border-radius:999px;font-size:9px;font-weight:700;line-height:1.25}
+.v93-pill.ok{background:rgba(215,243,107,.12);color:#e6fac1}.v93-pill.pending{background:rgba(255,214,140,.10);color:#ffe2a8}.v93-pill.no{background:rgba(255,170,160,.10);color:#ffd0ca}.v93-pill.wait{background:rgba(255,255,255,.08);color:#e3ece7}
+.v93-datebar{display:flex;align-items:end;gap:8px;margin:0 -16px;padding:8px 16px;background:#f3f6f2;border-top:1px solid rgba(255,255,255,.10);border-bottom:1px solid var(--v93-line)}
+.v93-datebar .arrival{width:172px}.v93-datebar .destination{flex:1;min-width:210px;max-width:390px}
+.v93-datebar label,.v93-field label,.v93-panel label{margin:0 0 3px;color:#617068!important;font-size:8px!important;font-weight:800!important;line-height:1.1}
+.v93-shell input,.v93-shell select,.v93-shell textarea{height:30px;min-height:30px!important;padding:5px 8px!important;border:1px solid #cfd9d2!important;border-radius:6px!important;background:#fffefa!important;color:var(--v93-ink)!important;font-size:11px!important;line-height:1.15}
+.v93-shell input:focus,.v93-shell select:focus,.v93-shell textarea:focus{border-color:#5b8b76!important;box-shadow:0 0 0 2px rgba(7,76,60,.12)!important}
+.v93-shell input:disabled{background:#edf1ed!important;color:#8a968f!important}
+.v93-datebar>.v93-btn{margin-left:auto}
+#v93-destino-nota{display:none!important}
+.v93-btn{gap:5px;min-height:30px;padding:5px 9px;border:1px solid #cfd9d2!important;border-radius:6px!important;background:#fffefa!important;color:#263d34!important;font-family:'Sora',system-ui,sans-serif!important;font-size:10px!important;font-weight:700!important;line-height:1.15}
+.v93-btn:hover{transform:none!important;box-shadow:none!important;background:#eef3ed!important}
+.v93-btn:focus-visible{outline:2px solid rgba(215,243,107,.85)!important;outline-offset:2px}
+.v93-btn.ok{background:var(--v93-green)!important;border-color:var(--v93-green)!important;color:#fff!important}.v93-btn.ok:hover{background:var(--v93-green-dark)!important}.v93-btn.ok *{color:#fff!important}
+.v93-btn.no{background:#fff4f2!important;border-color:#f1c7c1!important;color:#a52a20!important}.v93-btn.no:hover{background:#fee4e2!important}.v93-btn.no *{color:#a52a20!important;background:transparent!important}
+.v93-btn.light{background:#fffefa!important}.v93-btn.small{min-height:28px;padding:5px 8px;font-size:9px!important}
+.v93-datebar>.v93-btn.ok{background:var(--v93-lime)!important;border-color:var(--v93-lime)!important;color:var(--v93-green-dark)!important}.v93-datebar>.v93-btn.ok *{color:var(--v93-green-dark)!important}
+.v93-list{flex:1 1 auto;min-height:0;gap:5px;padding:8px 12px;background:#f4f7f3;scrollbar-gutter:auto}
+.v93-item{position:relative;display:grid;grid-template-columns:minmax(180px,1.25fr) minmax(0,5fr);gap:6px 11px;align-items:center;min-width:0;padding:7px 9px;border:1px solid var(--v93-line);border-radius:8px;background:#fffefa;box-shadow:0 1px 2px rgba(7,76,60,.025)}
+.v93-item:focus-within{border-color:#8aab99;box-shadow:0 0 0 2px rgba(7,76,60,.05)}
+.v93-item.confirmed{border-color:#c9ddcf;background:#fbfefa}.v93-item.pending{border-color:#e5d5ad;background:#fffdf7}.v93-item.cancelled{border-color:#eccdcb;background:#fffafa}
+.v93-item-head{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:3px;min-width:0}
+.v93-name{color:var(--v93-ink)!important;font-family:'Sora',system-ui,sans-serif!important;font-size:11px!important;font-weight:700!important;line-height:1.25}
+.v93-meta{margin-top:1px;color:var(--v93-muted)!important;font-size:9px;line-height:1.3}.v93-meta b{color:#314a3f!important}
+.v93-badge{padding:2px 5px;border-radius:4px;background:#edf1ed;color:#58675f!important;font-size:7px;line-height:1.25}
+.v93-badge.ok{background:#e6f1df;color:#17623f!important}.v93-badge.pending{background:#fff0cf;color:#8a5a09!important}.v93-badge.no{background:#fee4e2;color:#a52a20!important}
+.v93-fields{grid-column:2;display:grid;grid-template-columns:58px minmax(100px,.95fr) minmax(120px,1fr) minmax(112px,.95fr) auto;gap:5px;align-items:end;margin-top:0}
+.v93-field{min-width:0}.v93-actions{display:flex;gap:4px;align-items:center}.v93-actions .v93-btn{flex:none;padding-left:8px;padding-right:8px}
+.v93-note{grid-column:2;align-self:center;margin:0;color:var(--v93-muted)!important;font-size:9px;line-height:1.35}.v93-note.strong{color:#8a5a09!important}.v93-note.danger{color:#a52a20!important}
+.v93-panel{grid-column:1/-1;margin-top:1px;padding:7px 8px;border-radius:6px;background:#f3f6f2}
+.v93-panel-grid,.v93-panel.cancel .v93-panel-grid{grid-template-columns:165px minmax(150px,1fr) auto;gap:6px}.v93-panel-actions{gap:5px}.v93-panel .v93-note{grid-column:auto;margin:5px 0 0;font-size:9px}
+.v93-empty{padding:24px}
+.v93-history{max-height:140px;margin:0 12px 7px;padding:7px 9px;border-radius:7px;background:#fffefa}
+.v93-history summary{font-size:10px}.v93-history-detail{margin-top:7px;padding-top:7px}.v93-history-detail h4{font-size:11px}.v93-history-detail p{font-size:9px}
+.v93-table{margin-top:6px;font-size:9px}.v93-table th,.v93-table td{padding:4px 5px}.v93-table th{color:var(--v93-green);font-size:7px}
+.v93-opinion{margin:8px 12px 0;padding:9px 10px;border-color:#c9ddcf;border-radius:7px;background:#eef5e9}.v93-opinion h4{margin-bottom:3px;color:var(--v93-green);font-size:11px}.v93-opinion p{font-size:10px;line-height:1.4}
+.v93-footer{gap:9px;padding:7px 12px;border-top:1px solid var(--v93-line);background:#fffefa}
+.v93-footer-note{color:var(--v93-muted);font-size:9px;line-height:1.3}.v93-footer-actions{gap:5px}
+.v93-footer-actions .v93-btn.ok[onclick^="confirmarTodos93"]{display:none!important}
+.v93-toast{bottom:50px;padding:8px 11px;border-radius:7px;background:var(--v93-green-dark);font-size:10px}
+@media(max-width:900px){
+ .v93-item{display:block;padding:8px 9px}.v93-item-head{flex-direction:row;align-items:flex-start;justify-content:space-between;gap:8px}.v93-fields{grid-template-columns:58px 1fr 1fr 1fr;margin-top:5px}.v93-actions{grid-column:1/-1;justify-content:flex-end}.v93-note{margin-top:5px}.v93-panel-grid,.v93-panel.cancel .v93-panel-grid{grid-template-columns:150px 1fr}.v93-panel-actions{grid-column:1/-1;justify-content:flex-end}
+}
+@media(max-width:700px){
+ #modal-wrap:has(.v93-shell){padding:6px!important}#modal-box:has(.v93-shell){width:calc(100vw - 12px)!important;max-height:calc(100dvh - 12px)!important;border-radius:10px!important}.v93-shell{height:calc(100dvh - 12px);max-height:calc(100dvh - 12px)}
+ .v93-head{padding:9px 11px 0}.v93-titleline{flex-wrap:wrap;gap:6px}.v93-title{font-size:14px!important}.v93-title i{width:25px;height:25px}.v93-req-status{margin-left:33px;font-size:8px}.v93-summary{gap:4px;margin:6px 0 7px}.v93-pill{padding:3px 6px;font-size:8px}
+ .v93-datebar{display:grid;grid-template-columns:140px minmax(0,1fr);gap:6px;margin:0 -11px;padding:7px 11px}.v93-datebar .arrival,.v93-datebar .destination{width:auto;min-width:0;max-width:none}.v93-datebar>.v93-btn{grid-column:1/-1;width:100%;margin:0}
+ .v93-list{padding:7px;gap:5px}.v93-fields{grid-template-columns:1fr 1fr;gap:5px}.v93-actions{display:grid;grid-template-columns:1fr 1fr 1fr;gap:4px}.v93-actions .v93-btn{min-width:0;padding:5px 4px;white-space:normal}.v93-panel-grid,.v93-panel.cancel .v93-panel-grid{grid-template-columns:1fr}.v93-panel-actions{grid-column:auto}.v93-footer{flex-direction:row;align-items:center;padding:7px 9px}.v93-footer-note{max-width:62%}.v93-footer-actions{width:auto;flex:none}.v93-footer-actions .v93-btn{white-space:nowrap}.v93-history{margin:0 7px 6px}.v93-opinion{margin:7px 7px 0}
+}
+@media(max-width:390px){.v93-title{font-size:13px!important}.v93-actions .v93-btn{gap:3px;font-size:8px!important;padding:5px 2px}.v93-shell input,.v93-shell select{font-size:10px!important}.v93-footer-note{font-size:8px}}
+@media(prefers-reduced-motion:reduce){.v93-shell *{animation:none!important;transition:none!important}}
+</style>
+<script id="cozinha-v93-conferencia-js">
+(function(){
+ 'use strict';
+ const E=v=>String(v==null?'':v).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+ const Q=v=>JSON.stringify(String(v)).replace(/"/g,'&quot;');
+ const N=v=>{const n=Number(String(v==null?'':v).trim().replace(',','.'));return Number.isFinite(n)?n:0};
+ const F=v=>String(Math.round(N(v)*1000)/1000).replace('.',',');
+ const hoje=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+ const fd=d=>{if(!d||d==='N/A')return d==='N/A'?'N/A':'—';const p=String(d).slice(0,10).split('-');return p.length===3?p[2]+'/'+p[1]+'/'+p[0]:d};
+ const reqs=()=>window.requisicoes||[],achar=num=>reqs().find(r=>String(r.num)===String(num));
+ const getEstoque=()=>{try{if(typeof estoque!=='undefined'&&Array.isArray(estoque))return estoque}catch(e){}return window.estoque||[]};
+ const getCursos=()=>{try{if(typeof cursos!=='undefined'&&Array.isArray(cursos))return cursos}catch(e){}return window.cursos||[]};
+ const getCursoItens=()=>{try{if(typeof cursoItens!=='undefined'&&Array.isArray(cursoItens))return cursoItens}catch(e){}return window.cursoItens||[]};
+ const getMovimentos=()=>{try{if(typeof movimentos!=='undefined'&&Array.isArray(movimentos))return movimentos}catch(e){}return window.movimentos||[]};
+ const aberto=r=>!['Fechada','Recebida','Conferida','Cancelada'].includes(r.status);
+ const stItem=(r,i)=>i.chegada||(['Fechada','Recebida','Conferida'].includes(r.status)?(N(i.recebido)>0?'confirmado':'faltou'):'aguardando');
+ const saldo=i=>Math.max(0,N(i.requisitar)-N(i.recebido));
+ const podeConferir=(r,i)=>aberto(r)&&['aguardando','pendente'].includes(stItem(r,i))&&saldo(i)>0.0000001;
+ const semVal=(i,cat)=>{try{return !!(window.semValidade116&&window.semValidade116(i.nome,cat||i.categoria))}catch(e){return false}};
+ const cursoDe=r=>getCursos().find(c=>c.cid===r.cursoCid)||getCursos().find(c=>c.nome===r.curso)||null;
+ function historico(i,evento){i.historico=Array.isArray(i.historico)?i.historico:[];i.historico.push(evento)}
+ function resumo(r){const c={aguardando:0,confirmado:0,faltou:0,pendente:0};(r.itens||[]).forEach(i=>c[stItem(r,i)]=(c[stItem(r,i)]||0)+1);return c}
+ function falha(msg,k,acao){const e=new Error(msg);e.item=k;e.acao=acao||'';return e}
+ function destacar(k){const b=document.querySelector('#modal-box [data-v93-item="'+k+'"]');if(b){b.scrollIntoView({block:'center',behavior:'smooth'});const q=b.querySelector('.v93-qtd');if(q)q.focus({preventScroll:true})}}
+ function tratarErro(e){if(e.acao==='parcial'){window.abrirPainel93(e.item,'p','parcial');destacar(e.item);return}if(Number.isInteger(e.item))destacar(e.item);alert(e.message||'Não foi possível concluir a operação.')}
+ function categorias(i){let cats=[];try{if(typeof CATEGORIAS!=='undefined')cats=[...CATEGORIAS]}catch(e){}if(!cats.length)cats=['Geral','Hortifruti','Confeitaria','Farinhas e grãos'];let atual=i.categoria||'';if(!atual&&window.autoCategoria117)try{atual=window.autoCategoria117(i.nome)||''}catch(e){}if(atual&&!cats.includes(atual))cats.push(atual);return{cats,atual:atual||cats[0]}}
+ function badge(st,due){if(st==='confirmado')return '<span class="v93-badge ok">Recebido</span>';if(st==='faltou')return '<span class="v93-badge no">Cancelado</span>';if(st==='pendente')return '<span class="v93-badge pending">'+(due?'Conferência devida':'Entrega futura')+'</span>';return '<span class="v93-badge">Aguardando</span>'}
+ function statusGeral(r,ab,c){if(r.status==='Cancelada')return'<span class="v93-req-status cancelled">Requisição cancelada</span>';if(!ab)return'<span class="v93-req-status closed">Conferência concluída</span>';if(c.confirmado||c.pendente||c.faltou)return'<span class="v93-req-status">Em conferência</span>';return'<span class="v93-req-status">Aguardando chegada</span>'}
+ function itemHtml(r,i,k){
+  const st=stItem(r,i),edit=podeConferir(r,i),rest=saldo(i),due=edit&&st==='pendente'&&i.previstoEm&&i.previstoEm<=hoje();
+  const info=categorias(i),cod=i.codigoLote||(r.num+'-'+String(k+1).padStart(2,'0')),val=i.validadeRec||i.validadeRdm||i.validade||'',sv=semVal(i,info.atual);
+  const classe=st==='confirmado'?'confirmed':st==='pendente'?'pending':st==='faltou'?'cancelled':'';
+  return `<section class="v93-item ${classe}" data-v93-item="${k}" aria-label="${E(i.nome)}">
+   <div class="v93-item-head"><div><h4 class="v93-name">${E(i.nome)}</h4><span class="v93-meta">Pedido: <b>${F(i.requisitar)} ${E(i.unidade||'')}</b>${N(i.recebido)>0?` · Já recebido: <b>${F(i.recebido)}</b>`:''}${edit&&N(i.recebido)>0?` · Saldo: <b>${F(rest)}</b>`:''}${st==='pendente'&&i.previstoEm?` · Previsão: <b>${fd(i.previstoEm)}</b>`:''}</span></div>${badge(st,due)}</div>
+   ${edit?`<div class="v93-fields">
+    <div class="v93-field"><label for="v93-q-${k}">Qtd chegou</label><input id="v93-q-${k}" class="v93-qtd" type="number" min="0" max="${rest}" step="any" inputmode="decimal" value="${rest}" aria-label="Quantidade que chegou de ${E(i.nome)}"></div>
+    <div class="v93-field"><label for="v93-c-${k}">Código / lote</label><input id="v93-c-${k}" class="v93-lote" value="${E(cod)}" aria-label="Código ou lote de ${E(i.nome)}"></div>
+    <div class="v93-field"><label for="v93-v-${k}">Validade</label><input id="v93-v-${k}" class="v93-validade" type="date" value="${E(val==='N/A'?'':val)}" ${sv?'disabled title="Este item não exige validade"':''} aria-label="Validade de ${E(i.nome)}"></div>
+    <div class="v93-field"><label for="v93-t-${k}">Categoria</label><select id="v93-t-${k}" class="v93-categoria" onchange="v93Categoria93(this,${k})" aria-label="Categoria de ${E(i.nome)}">${info.cats.map(c=>`<option ${c===info.atual?'selected':''}>${E(c)}</option>`).join('')}</select></div>
+    <div class="v93-actions"><button type="button" class="v93-btn ok" onclick="itemChegou93(${Q(r.num)},${k})"><i class="fa-solid fa-check"></i> Chegou</button><button type="button" class="v93-btn light" onclick="abrirPainel93(${k},'p','agendar')"><i class="fa-regular fa-calendar"></i> Outra data</button><button type="button" class="v93-btn no" onclick="abrirPainel93(${k},'c','cancelar')"><i class="fa-solid fa-ban"></i> Não atende</button></div>
+   </div>
+   <div class="v93-panel" id="v93-p-${k}" data-mode="agendar" hidden><div class="v93-panel-grid"><div><label for="v93-prev-${k}">Nova data prevista</label><input id="v93-prev-${k}" class="v93-prev" type="date" min="${hoje()}" value="${E(i.previstoEm||'')}"></div><div><label for="v93-obs-${k}">Observação</label><input id="v93-obs-${k}" class="v93-obs" placeholder="Ex.: entrega confirmada para a próxima semana" value="${st==='pendente'?E(i.justificativa||''):''}"></div><div class="v93-panel-actions"><button type="button" class="v93-btn ok" onclick="salvarData93(${Q(r.num)},${k})"><i class="fa-solid fa-floppy-disk"></i> <span id="v93-p-label-${k}">Salvar nova data</span></button><button type="button" class="v93-btn light" onclick="fecharPainel93(${k},'p')">Voltar</button></div></div><p class="v93-note" id="v93-p-note-${k}">O saldo fica em aberto e nenhuma quantidade entra no estoque nesta etapa.</p></div>
+   <div class="v93-panel cancel" id="v93-canc-${k}" hidden><div class="v93-panel-grid"><div><label for="v93-motivo-${k}">Motivo obrigatório</label><select id="v93-motivo-${k}" class="v93-motivo"><option value="">Selecione…</option><option>Produto em falta no fornecedor</option><option>Fornecedor não atende este item</option><option>Produto descontinuado</option><option>Outro motivo</option></select></div><div><label for="v93-cancel-obs-${k}">Observação</label><input id="v93-cancel-obs-${k}" class="v93-cancel-obs" placeholder="Detalhe, se necessário"></div><div class="v93-panel-actions"><button type="button" class="v93-btn no" onclick="confirmarCancelamento93(${Q(r.num)},${k})"><i class="fa-solid fa-ban"></i> Cancelar saldo</button><button type="button" class="v93-btn light" onclick="fecharPainel93(${k},'c')">Voltar</button></div></div><p class="v93-note">Somente o saldo de ${F(rest)} ${E(i.unidade||'')} será cancelado${N(i.recebido)>0?'; o que já chegou permanece registrado':''}.</p></div>`:`<p class="v93-note ${st==='faltou'?'danger':st==='pendente'?'strong':''}">${st==='confirmado'?`Recebimento concluído${i.chegouEm?' em '+fd(i.chegouEm):''}. Lote: <b>${E(i.codigoLote||'—')}</b> · Validade: <b>${fd(i.validadeRec||i.validadeRdm||i.validade)}</b>`:st==='faltou'?E(i.justificativa||i.motivoCancel||'Saldo não atendido pelo fornecedor.'):i.previstoEm?'Entrega prevista para '+fd(i.previstoEm)+'.':'Item indisponível para conferência.'}</p>`}
+  </section>`;
+ }
+ function parecerHtml(r,c,ix){const dest=c.destino&&c.destino.tipo==='curso'?'Curso: '+c.destino.nome:'Estoque geral';return `<div class="v93-history-detail"><h4>Parecer ${ix+1} — ${fd(c.dataChegada)}</h4><p>Conferido em ${new Date(c.em).toLocaleString('pt-BR')} · Destino: <b>${E(dest)}</b></p><p>${E(c.texto)}</p><table class="v93-table"><thead><tr><th>Item</th><th>Recebido</th><th>Pendente</th><th>Cancelado</th><th>Previsão</th></tr></thead><tbody>${(c.itens||[]).map(x=>`<tr><td>${E(x.nome)}</td><td>${F(x.recebido)} ${E(x.unidade)}</td><td>${F(x.pendente)} ${E(x.unidade)}</td><td>${F(x.cancelado)} ${E(x.unidade)}</td><td>${fd(x.previstoEm)}</td></tr>`).join('')}</tbody></table></div>`}
+ function historicoHtml(r){const h=Array.isArray(r.conferencias)?r.conferencias:[];return h.length?`<details class="v93-history"><summary><i class="fa-solid fa-file-lines"></i> Pareceres de recebimento (${h.length})</summary>${h.map((c,ix)=>parecerHtml(r,c,ix)).join('')}</details>`:''}
+ function renderConferencia(num,mensagem){
+  const r=achar(num);if(!r)return;const ab=aberto(r),c=resumo(r),restantes=(r.itens||[]).filter(i=>podeConferir(r,i)).length,destino=cursoDe(r),cursos=getCursos();
+  const total=(r.itens||[]).reduce((s,i)=>s+N(i.requisitar),0),receb=(r.itens||[]).reduce((s,i)=>s+N(i.recebido),0);
+  abrirModal(`<div class="v93-shell">
+   <div class="v93-head"><div class="v93-titleline"><h3 class="v93-title"><i class="fa-solid fa-shield-halved"></i> Conferência de chegada — ${E(r.num)}</h3>${statusGeral(r,ab,c)}</div>
+    <div class="v93-summary"><span class="v93-pill ok"><i class="fa-solid fa-check"></i> ${c.confirmado} chegou</span><span class="v93-pill pending"><i class="fa-solid fa-hourglass-half"></i> ${c.pendente} entrega futura</span><span class="v93-pill no"><i class="fa-solid fa-xmark"></i> ${c.faltou} cancelado</span><span class="v93-pill wait"><i class="fa-regular fa-circle"></i> ${c.aguardando} a conferir</span></div>
+    ${ab?`<div class="v93-datebar"><div class="arrival"><label for="v93-data">Data de chegada</label><input id="v93-data" type="date" max="${hoje()}" value="${hoje()}"></div><div class="destination"><label for="v93-destino">Destino dos itens confirmados</label><select id="v93-destino" onchange="atualizarDestino93()"><option value="">Estoque geral — sem curso</option>${cursos.map(x=>`<option value="${E(x.cid)}" ${destino&&destino.cid===x.cid?'selected':''}>${E(x.nome)}${x.codigo?' — '+E(x.codigo):''}</option>`).join('')}</select></div>${restantes?`<button type="button" class="v93-btn ok" onclick="confirmarTodos93(${Q(r.num)})"><i class="fa-solid fa-check-double"></i> Confirmar todos os restantes</button>`:''}<p class="v93-note" id="v93-destino-nota" style="width:100%;margin:0">${destino?'Os itens confirmados serão registrados pelo estoque e remanejados automaticamente para '+E(destino.nome)+'.':'Os itens confirmados ficarão disponíveis no estoque geral.'}</p></div>`:''}
+   </div>
+   <div class="v93-list">${(r.itens||[]).map((i,k)=>itemHtml(r,i,k)).join('')||'<p class="v93-empty">Esta requisição não possui itens.</p>'}</div>
+   ${historicoHtml(r)}
+   <div class="v93-footer"><span class="v93-footer-note">Pedido total: <b>${F(total)}</b> · Recebido: <b>${F(receb)}</b> · Pendências não entram no estoque.</span><div class="v93-footer-actions"><button type="button" class="v93-btn light" onclick="fecharModal()">${ab?'Voltar':'Fechar'}</button>${ab&&restantes?`<button type="button" class="v93-btn ok" onclick="confirmarTodos93(${Q(r.num)})"><i class="fa-solid fa-check-double"></i> Confirmar restantes</button>`:''}${ab&&!restantes?`<button type="button" class="v93-btn ok" onclick="fecharReq83(${Q(r.num)})"><i class="fa-solid fa-lock"></i> Fechar requisição</button>`:''}</div></div>
+   ${mensagem?`<div class="v93-toast" role="status"><i class="fa-solid fa-circle-check"></i> ${E(mensagem)}</div>`:''}
+  </div>`,true);
+  if(mensagem)setTimeout(()=>{const t=document.querySelector('#modal-box .v93-toast');if(t)t.remove()},3800);
+ }
+ window.conferirReq83=function(num){renderConferencia(num)};
+ window.abrirConferencia=window.conferirReq83;window.confirmarRecebimento25=window.conferirReq83;
+ window.atualizarDestino93=function(){const cid=(document.getElementById('v93-destino')||{}).value,c=getCursos().find(x=>x.cid===cid),el=document.getElementById('v93-destino-nota');if(el)el.textContent=c?'Os itens confirmados serão registrados pelo estoque e remanejados automaticamente para '+c.nome+'.':'Os itens confirmados ficarão disponíveis no estoque geral.'};
+ window.v93Categoria93=function(sel,k){const b=sel.closest('[data-v93-item]'),iNome=b&&b.querySelector('.v93-name'),v=b&&b.querySelector('.v93-validade');if(!v||!iNome)return;const sv=semVal({nome:iNome.textContent,categoria:sel.value},sel.value);v.disabled=sv;if(sv)v.value='';v.title=sv?'Este item não exige validade':''};
+ window.abrirPainel93=function(k,tipo,modo){const card=document.querySelector('#modal-box [data-v93-item="'+k+'"]');if(!card)return;const p=card.querySelector('#v93-'+(tipo==='p'?'p':'canc')+'-'+k),outro=card.querySelector('#v93-'+(tipo==='p'?'canc':'p')+'-'+k);if(outro)outro.hidden=true;if(!p)return;p.hidden=false;if(tipo==='p'){p.dataset.mode=modo||'agendar';const q=N((card.querySelector('.v93-qtd')||{}).value),parcial=p.dataset.mode==='parcial';const label=document.getElementById('v93-p-label-'+k),note=document.getElementById('v93-p-note-'+k);if(label)label.textContent=parcial?'Confirmar parcial e agendar':'Salvar nova data';if(note)note.textContent=parcial?'Serão recebidas '+F(q)+' unidade(s) agora. Informe a data do saldo restante.':'O saldo fica em aberto e nenhuma quantidade entra no estoque nesta etapa.'}const input=p.querySelector('input,select');if(input)input.focus()};
+ window.fecharPainel93=function(k,tipo){const p=document.getElementById('v93-'+(tipo==='p'?'p':'canc')+'-'+k);if(p)p.hidden=true};
+ function contexto(r){const data=(document.getElementById('v93-data')||{}).value||hoje();if(!/^\d{4}-\d{2}-\d{2}$/.test(data)||data>hoje())throw falha('Informe uma data de chegada válida, sem data futura.');const cid=(document.getElementById('v93-destino')||{}).value||'',curso=getCursos().find(c=>c.cid===cid);if(cid&&!curso)throw falha('Selecione um curso de destino válido.');return{chegada:data,destino:curso?{tipo:'curso',cid:curso.cid,nome:curso.nome}:{tipo:'estoque',nome:'Estoque geral'}}}
+ function bloco(k){return document.querySelector('#modal-box [data-v93-item="'+k+'"]')}
+ function montarChegada(r,k,ctx){const i=r.itens[k],b=bloco(k);if(!i||!b||!podeConferir(r,i))throw falha('Este item não está disponível para conferência.',k);const rest=saldo(i),qtd=N(b.querySelector('.v93-qtd').value),lote=b.querySelector('.v93-lote').value.trim(),categoria=b.querySelector('.v93-categoria').value,prev=b.querySelector('.v93-prev').value;let validade=b.querySelector('.v93-validade').value;if(qtd<=0)throw falha('Informe uma quantidade maior que zero ou use “Outra data”.',k);if(qtd>rest+0.000001)throw falha('A quantidade de '+i.nome+' ultrapassa o saldo de '+F(rest)+' '+String(i.unidade||'')+'.',k);if(!lote)throw falha('Informe o código ou lote de '+i.nome+'.',k);if(!validade){if(semVal(i,categoria))validade='N/A';else throw falha('Informe a validade de '+i.nome+'.',k)}const restante=Math.max(0,rest-qtd);if(restante>0.000001&&!prev)throw falha('Para concluir a entrega parcial de '+i.nome+', informe a data prevista para o restante.',k,'parcial');if(prev&&prev<hoje())throw falha('A data prevista para o restante de '+i.nome+' não pode estar no passado.',k,'parcial');return{k,i,qtd,restante,previstoEm:restante>0?prev:'',lote,validade,categoria,cancelado:0,motivo:'',obs:(b.querySelector('.v93-obs')||{}).value||'',chegada:ctx.chegada}}
+ function montarAgendamento(r,k,ctx){const i=r.itens[k],b=bloco(k);if(!i||!b||!podeConferir(r,i))throw falha('Este item não está disponível para reagendamento.',k);const prev=b.querySelector('.v93-prev').value;if(!prev)throw falha('Informe a nova data prevista de entrega.',k);if(prev<hoje())throw falha('A nova data prevista não pode estar no passado.',k);return{k,i,qtd:0,restante:saldo(i),previstoEm:prev,lote:'',validade:'',categoria:b.querySelector('.v93-categoria').value,cancelado:0,motivo:'',obs:b.querySelector('.v93-obs').value.trim(),chegada:ctx.chegada}}
+ function montarCancelamento(r,k,ctx){const i=r.itens[k],b=bloco(k);if(!i||!b||!podeConferir(r,i))throw falha('Este item não está disponível para cancelamento.',k);const motivo=b.querySelector('.v93-motivo').value;if(!motivo)throw falha('Selecione o motivo pelo qual o fornecedor não atende o saldo.',k);return{k,i,qtd:0,restante:0,previstoEm:'',lote:'',validade:'',categoria:i.categoria||'',cancelado:saldo(i),motivo,obs:b.querySelector('.v93-cancel-obs').value.trim(),chegada:ctx.chegada}}
+ function mov(tipo,r,i,op,destino){if(typeof window.registrarMov==='function')try{window.registrarMov(tipo,{nome:i.nome,id:op.lote,validade:op.validade},op.qtd,destino)}catch(e){}}
+ function lancar(r,i,op,destino){
+  mov('Recebimento conferido pelo estoque — RDM '+r.num,r,i,op,'Estoque');
+  if(destino.tipo==='curso'){
+   const c=getCursos().find(x=>x.cid===destino.cid);if(!c)throw new Error('O curso de destino não foi encontrado.');const itens=getCursoItens(),ex=itens.find(x=>x.cid===c.cid&&x.codigo===op.lote&&x.validade===op.validade&&x.nome===i.nome);
+   if(ex){ex.enviada=N(ex.enviada)+op.qtd;ex.reqNum=r.num;ex.chegouEm=op.chegada;ex.recebimentoConferido=true}else itens.push({cid:c.cid,codigo:op.lote,nome:i.nome,categoria:op.categoria,unidade:i.unidade||'Un',validade:op.validade,entrada:op.chegada,enviada:op.qtd,devolvida:0,quando:new Date().toISOString(),reqNum:r.num,chegouEm:op.chegada,origem:'Recebimento conferido pelo estoque',recebimentoConferido:true});
+   mov('Remanejamento automático após recebimento — RDM '+r.num,r,i,op,c.nome);
+  }else{
+   const est=getEstoque(),alvo=est.find(e=>e.id===op.lote&&e.validade===op.validade&&e.nome===i.nome);if(alvo){alvo.qtd=N(alvo.qtd)+op.qtd;alvo.reqNum=r.num;alvo.chegouEm=op.chegada;alvo.recebimentoConferido=true}else est.unshift({id:op.lote,nome:i.nome,categoria:op.categoria,qtd:op.qtd,unidade:i.unidade||'Un',entrada:op.chegada,validade:op.validade,reqNum:r.num,chegouEm:op.chegada,recebimentoConferido:true});
+   mov('Disponibilização no estoque geral — RDM '+r.num,r,i,op,'Estoque');
+  }
+ }
+ function restaurarArray(arr,json){const vals=JSON.parse(json);arr.splice(0,arr.length,...vals)}
+ function processar(r,ops,ctx){
+  const snap={r:JSON.stringify(r),est:JSON.stringify(getEstoque()),ci:JSON.stringify(getCursoItens()),mv:JSON.stringify(getMovimentos())};let recebidoTotal=0,pendenteTotal=0,canceladoTotal=0;const parecerItens=[];
+  try{
+   ops.forEach(op=>{const i=op.i,antes=saldo(i);if(op.qtd>0){lancar(r,i,op,ctx.destino);i.recebido=N(i.recebido)+op.qtd;i.codigoLote=op.lote;i.validadeRec=op.validade;i.categoria=op.categoria;i.chegouEm=op.chegada;i.ultimoDestino=ctx.destino.nome;historico(i,{em:new Date().toISOString(),tipo:'recebido',quantidade:op.qtd,lote:op.lote,validade:op.validade,destino:ctx.destino.nome});recebidoTotal+=op.qtd}
+    if(op.cancelado>0){i.chegada='faltou';i.previstoEm='';i.motivoCancel=op.motivo+(op.obs?' — '+op.obs:'');i.justificativa=i.motivoCancel;i.canceladoEm=hoje();historico(i,{em:new Date().toISOString(),tipo:'cancelado',quantidade:op.cancelado,motivo:i.motivoCancel});canceladoTotal+=op.cancelado}
+    else if(op.restante>0){i.chegada='pendente';i.previstoEm=op.previstoEm;i.justificativa=(op.qtd>0?'Recebimento parcial: ':'Entrega agendada: ')+'faltam '+F(op.restante)+' '+(i.unidade||'')+' para '+fd(op.previstoEm)+(op.obs?' — '+op.obs:'');historico(i,{em:new Date().toISOString(),tipo:'pendente',quantidade:op.restante,previstoEm:op.previstoEm,obs:op.obs});pendenteTotal+=op.restante}
+    else{i.chegada='confirmado';i.previstoEm='';i.justificativa=antes===op.qtd?'Recebimento integral conferido pelo estoque.':'Recebimento concluído após entrega parcial.'}
+    parecerItens.push({nome:i.nome,unidade:i.unidade||'',recebido:op.qtd,pendente:op.restante,cancelado:op.cancelado,previstoEm:op.previstoEm,lote:op.lote,motivo:op.motivo});
+   });
+   const ainda=(r.itens||[]).some(i=>podeConferir(r,i));r.cursoCid=ctx.destino.tipo==='curso'?ctx.destino.cid:'';r.curso=ctx.destino.tipo==='curso'?ctx.destino.nome:'';r.status=ainda?'Recebimento parcial':'Fechada';r.ultimaConferenciaEm=new Date().toISOString();r.ultimoDestino=ctx.destino.nome;r.ultimaDataChegada=ctx.chegada;
+   const futuras=(r.itens||[]).filter(i=>stItem(r,i)==='pendente'&&i.previstoEm).map(i=>i.previstoEm).sort();if(futuras.length)r.dataEntrega=futuras[futuras.length-1];
+   if(recebidoTotal>0)r.primeiraRecebidaEm=r.primeiraRecebidaEm||ctx.chegada;if(!ainda){r.fechadaEm=hoje();r.recebidaEm=r.recebidaEm||ctx.chegada;r.conferidaEm=new Date().toISOString()}
+   const texto=(recebidoTotal>0?'Material recebido e conferido pelo estoque: '+F(recebidoTotal)+' unidade(s). ':'Nenhuma quantidade recebida nesta etapa. ')+(ctx.destino.tipo==='curso'?'As quantidades confirmadas foram remanejadas para o curso '+ctx.destino.nome+'. ':'As quantidades confirmadas foram disponibilizadas no estoque geral. ')+(pendenteTotal>0?'Saldo de '+F(pendenteTotal)+' unidade(s) mantido como pendente, sem movimentação. ':'')+(canceladoTotal>0?'Saldo não atendido cancelado: '+F(canceladoTotal)+' unidade(s). ':'')+(!pendenteTotal&&!canceladoTotal?'Não há saldo pendente nesta etapa.':'');
+   r.conferencias=Array.isArray(r.conferencias)?r.conferencias:[];r.conferencias.push({em:new Date().toISOString(),dataChegada:ctx.chegada,destino:ctx.destino,itens:parecerItens,recebidoTotal,pendenteTotal,canceladoTotal,fechada:!ainda,texto});
+   if(typeof window.salvarDados==='function')window.salvarDados();else localStorage.setItem('modesk_senac_requisicoes',JSON.stringify(reqs()));
+  }catch(e){try{Object.keys(r).forEach(k=>delete r[k]);Object.assign(r,JSON.parse(snap.r));restaurarArray(getEstoque(),snap.est);restaurarArray(getCursoItens(),snap.ci);restaurarArray(getMovimentos(),snap.mv)}catch(_){}throw e}
+  try{window.renderEstoque&&window.renderEstoque()}catch(e){}try{window.renderCursos&&window.renderCursos()}catch(e){}try{window.renderRequisicoes&&window.renderRequisicoes()}catch(e){}
+  return r.conferencias[r.conferencias.length-1];
+ }
+ function mostrarParecer(r,c){const ix=r.conferencias.indexOf(c);abrirModal(`<div class="v93-shell"><div class="v93-head"><div class="v93-titleline"><h3 class="v93-title"><i class="fa-solid fa-file-circle-check"></i> Parecer de recebimento — ${E(r.num)}</h3><span class="v93-req-status ${c.fechada?'closed':''}">${c.fechada?'Requisição concluída':'Saldo pendente'}</span></div><div class="v93-summary"><span class="v93-pill ok">${F(c.recebidoTotal)} recebido(s)</span><span class="v93-pill pending">${F(c.pendenteTotal)} pendente(s)</span><span class="v93-pill no">${F(c.canceladoTotal||0)} cancelado(s)</span></div></div><div class="v93-opinion"><h4>Parecer do estoque</h4><p>${E(c.texto)}</p></div><div class="v93-list">${parecerHtml(r,c,ix)}</div><div class="v93-footer"><span class="v93-footer-note">O parecer foi salvo no histórico da requisição.</span><div class="v93-footer-actions"><button type="button" class="v93-btn light" onclick="conferirReq83(${Q(r.num)})">Ver requisição</button><button type="button" class="v93-btn ok" onclick="fecharModal()">Concluir</button></div></div></div>`,true)}
+ function concluir(r,ops,ctx){const c=processar(r,ops,ctx);if(c.fechada)mostrarParecer(r,c);else renderConferencia(r.num,'Recebimento salvo. O estoque e o histórico foram atualizados.')}
+ window.itemChegou93=function(num,k){const r=achar(num);if(!r)return;try{const ctx=contexto(r),op=montarChegada(r,k,ctx);concluir(r,[op],ctx)}catch(e){tratarErro(e)}};
+ window.salvarData93=function(num,k){const r=achar(num);if(!r)return;try{const ctx=contexto(r),p=document.getElementById('v93-p-'+k),op=p&&p.dataset.mode==='parcial'?montarChegada(r,k,ctx):montarAgendamento(r,k,ctx);concluir(r,[op],ctx)}catch(e){tratarErro(e)}};
+ window.confirmarCancelamento93=function(num,k){const r=achar(num);if(!r)return;try{const ctx=contexto(r),op=montarCancelamento(r,k,ctx);concluir(r,[op],ctx)}catch(e){tratarErro(e)}};
+ window.confirmarTodos93=function(num){const r=achar(num);if(!r)return;try{const ctx=contexto(r),ops=[];(r.itens||[]).forEach((i,k)=>{if(podeConferir(r,i))ops.push(montarChegada(r,k,ctx))});if(!ops.length)throw falha('Não há itens disponíveis para confirmação.');concluir(r,ops,ctx)}catch(e){tratarErro(e)}};
+ window.todosOk83=window.confirmarTodos93;window.confirmarRecebimentoParcial119=window.confirmarTodos93;
+ window.cancelarSaldo119=function(num,k){window.abrirPainel93(k,'c','cancelar')};
+ window.fecharReq83=function(num){const r=achar(num);if(!r)return;const c=resumo(r);if(c.aguardando||c.pendente){alert('Ainda há itens a conferir ou com entrega futura.');return}r.status='Fechada';r.fechadaEm=hoje();r.recebidaEm=r.recebidaEm||hoje();r.conferidaEm=new Date().toISOString();try{window.salvarDados&&window.salvarDados();window.renderRequisicoes&&window.renderRequisicoes();const h=Array.isArray(r.conferencias)?r.conferencias:[];if(h.length)mostrarParecer(r,h[h.length-1]);else renderConferencia(num,'Requisição fechada.')}catch(e){alert('Não foi possível fechar a requisição: '+e.message)}};
+})();
+</script>
+
 </body>
 </html>
